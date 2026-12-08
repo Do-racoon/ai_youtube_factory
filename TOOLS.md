@@ -30,6 +30,47 @@ AI 영상 도구는 몇 달 단위로 바뀐다. 아래는 조사 시점의 비�
 - 한국어 대사와 입 모양이 맞는지가 가장 큰 위험이다. 테스트 컷에서 Veo 내장 한국어 음성과 ElevenLabs 음성 + Kling 립싱크를 비교해 하나로 정한다.
 - 자막: CapCut 자동 자막으로 한국어 SRT를 만들고 사람이 검수한 뒤, 영어 등 번역 자막은 Claude로 번역해 다시 검수한다.
 
+## API로 자동화하기 (2026-12-08 조사)
+
+저장소 이름대로 "공장"을 만든다면, 사람이 할 일은 대본·검수·업로드만 남기고 나머지를 API로 연결한다.
+
+### 파이프라인
+
+```
+대본(md) ─→ 샷 리스트(JSON) ─→ ① 이미지 API: 샷별 첫 프레임 (캐릭터 시트를 레퍼런스로)
+                              ─→ ② 영상 API: 첫 프레임 → 3~8초 클립
+                              ─→ ③ 음성 API: 캐릭터별 대사 음성
+                              ─→ ④ 합치기: FFmpeg로 컷 연결·음성·효과음·자막
+                              ─→ ⑤ 사람 검수 → 유튜브 업로드
+```
+
+### 단계별 추천
+
+| 단계 | 추천 | 이유 | 대안 |
+| --- | --- | --- | --- |
+| 모델 통합 창구 | **fal.ai** | 키 하나로 Kling 3, Seedance 2, Veo 3.1, 이미지 모델, ElevenLabs까지 같은 방식으로 호출. 쓴 만큼만 결제 | ModelsLab, Replicate |
+| 이미지 (캐릭터 시트·첫 프레임) | Nano Banana 계열 (fal 또는 Gemini API) | 레퍼런스 이미지로 같은 인물 유지 | GPT-Image-2 (OpenAI API) |
+| 영상 — 동작 컷 | Kling 3.0 | 공식 REST API 있음 (kling.ai/dev). 1080p+음성 기준 초당 약 $0.15 | Seedance 2.0 (fal, BytePlus) |
+| 영상 — 대사 클로즈업 | Veo 3.1 | 입 모양과 대사가 강점. 초당 $0.40(Fast는 $0.10~0.12) | Kling 립싱크 |
+| 음성 | ElevenLabs API | 캐릭터별 voice ID 고정, v3 모델이 감정 표현 강함. 1,000자당 약 $0.08~0.10 | — |
+| 자막 | ElevenLabs Scribe 또는 Whisper | 음성에서 한국어 SRT 자동 생성 후 사람이 검수 | CapCut 자동 자막 |
+| 합치기 | FFmpeg (스크립트) | 무료, 자동화 가능. 세밀한 편집이 필요하면 CapCut에서 마무리 | Remotion |
+| 업로드 | 처음에는 직접 업로드 | 합성 콘텐츠 표시를 매번 직접 확인하기 위해. 안정되면 YouTube Data API 검토 | — |
+
+### 주의할 점
+
+- **Veo 3.1:** Gemini API의 프리뷰 버전은 2026-10-22에 종료됐다. 지금은 Google Cloud(Vertex AI)나 fal 같은 중개 서비스로 쓴다.
+- **Sora:** 2026-09-24에 API까지 종료. 쓰지 않는다.
+- **중개 서비스는 원가보다 비싸다.** 처음에는 fal로 여러 모델을 비교하고, 주력 모델이 정해지면 그 회사 공식 API로 옮겨 단가를 낮춘다.
+- **API 키는 저장소에 올리지 않는다.** `.env` 파일에 두고 `.gitignore`로 제외한다.
+
+### 비용 감 잡기 (1화 85초 기준, 추정)
+
+- 버려지는 생성분까지 포함해 완성본의 3~4배, 약 250~350초를 생성한다고 가정.
+- 전부 Kling(초당 약 $0.15)이면 화당 약 $40~55. 대사 컷 30%를 Veo(초당 $0.40)로 하면 약 $65~90.
+- 음성·이미지 비용은 영상에 비해 작다 (화당 몇 달러).
+- 시즌 1(16화)은 대략 **$650~1,500**. 가격은 자주 바뀌므로 테스트 컷 실제 비용으로 다시 계산한다.
+
 ## 영상 모델 선택 근거
 
 | 모델 | 강점 | 약점 | 우리 용도 |
@@ -72,3 +113,11 @@ AI 영상 도구는 몇 달 단위로 바뀐다. 아래는 조사 시점의 비�
 - [invideo — AI animation generator (이미지 모델)](https://invideo.io/blog/ai-animation-generator/)
 - [invideo — 시리즈 일관성](https://invideo.io/faq/how-do-you-create-an-ai-video-series-with-consistent/)
 - [Kittl — AI video character consistency workflow](https://www.kittl.com/blogs/?p=22347)
+- [benchlm — Veo 3.1 API 가격](https://benchlm.ai/md/media-pricing/veo.md)
+- [developersdigest — Gemini API Veo 프리뷰 종료](https://www.developersdigest.tech/models/video-generation/google-gemini-api)
+- [revid — AI 영상 가격 지수 (Sora·Veo 프리뷰 종료)](https://www.revid.ai/case-studies/ai-video-price-index)
+- [DEV — Kling API 가격](https://dev.to/evan-dong/kling-ai-video-generation-pricing-complete-cost-breakdown-for-developers-2026-3fnp)
+- [Kling 개발자 페이지 안내](https://kling.ai/llms.txt)
+- [fal — 영상 모델 통합 API](https://fal.ai/learn/tools/ai-image-to-video-generators)
+- [techsy — AI 영상 API 제공사 비교](https://techsy.io/en/blog/best-ai-video-providers)
+- [ElevenLabs API 요금](https://elevenlabs.io/ko/pricing/api)

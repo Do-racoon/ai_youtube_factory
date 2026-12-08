@@ -1,0 +1,16 @@
+# API 키
+.env
+.env.*
+
+# 생성물 (영상·음성·대용량 이미지는 저장소 밖에 보관)
+output/
+renders/
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# 기타
+.DS_Store
+__pycache__/
+node_modules/
