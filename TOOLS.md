@@ -3,7 +3,26 @@
 AI 영상 도구는 몇 달 단위로 바뀐다. 아래는 조사 시점의 비교 글들을 종합한 것이며,
 **버전·가격·상업 이용 조건은 결제 전에 각 공식 사이트에서 다시 확인한다.**
 
-## 제작 순서와 단계별 도구
+## 결론: 실제 제작자들이 쓰는 조합 (2026-12-08 조사, 이 문서의 최우선 기준)
+
+여러 제작 튜토리얼과 업계 보도를 비교하면 개인 제작자의 작업 방식은 거의 하나로 모인다.
+
+```
+① 대본·샷 나누기: Claude 같은 LLM
+② 캐릭터 시트·장소 이미지: Nano Banana 2/Pro 또는 GPT Image 2
+③ 샷 생성: Seedance 2.5 (또는 Kling 3.0/4.0) — 매 샷마다 확정된 캐릭터 시트를 다시 첨부
+④ 목소리: 모델 내장 대사 + 립싱크, 부족하면 ElevenLabs(한국어는 타입캐스트도 비교)
+⑤ 편집: CapCut — 컷 연결, 자동 자막(대부분 소리 끄고 봄), 필름 그레인
+```
+
+- **영상 모델은 Seedance가 대세.** 중국 제작사들은 효율과 비용, 배우기 쉬움 때문에 Seedance를 가장 많이 쓴다. 2.5는 한 번에 30초, 샷 안에서 두 인물이 대화하며 입 모양까지 맞춘다.
+- **가장 효율적인 한 곳: Dreamina (CapCut의 AI 플랫폼).** Seedance 2.5와 Veo 3.1을 함께 쓰고, 대본을 시리즈로 바꾸는 Drama Studio가 있으며, 편집은 같은 회사 CapCut으로 이어진다. 도구를 오가는 시간이 가장 적다.
+- **대안 한 곳: Higgsfield.** 숏드라마 스튜디오 + Seedance 2.5·Kling 4.0, Claude와 연결 가능.
+- **국내: 비글루 스튜디오(베타).** 숏드라마 앱 비글루가 직접 만든 제작 플랫폼. 비글루는 AI 숏드라마를 만들며 단계마다 외부 도구를 최대 15개씩 써야 했던 비효율 때문에 이걸 만들었다. 비글루 공모전·배포와 연결될 수 있어 지켜볼 가치가 있다.
+
+**우리 결정 (테스트 전 가설):** Dreamina에서 Nano Banana 계열 이미지 + Seedance 2.5로 1화 테스트 컷을 만든다. 한국어 대사 품질이 모자라면 대사만 타입캐스트/ElevenLabs로 만들어 립싱크한다. 결과가 좋으면 그대로 가고, 반복 작업이 늘어나면 아래 API 공장으로 옮긴다.
+
+## 제작 순서와 단계별 도구 (초기 조사, 위 결론이 우선)
 
 | 단계 | 하는 일 | 1순위 | 대안 |
 | --- | --- | --- | --- |
@@ -163,3 +182,9 @@ ElevenLabs는 다국어 품질이 좋지만, 한국어 감정 연기만 놓고 �
 - [Kittl — Seedance 2.5 테스트](https://www.kittl.com/blogs/?p=26160)
 - [타입캐스트 — 감정 표현 TTS API 비교](https://typecast.ai/kr/learn/?p=7999)
 - [수퍼톤 API](https://www.supertone.ai/ko/api)
+- [freeaivideohub — 제작자 17명의 공통 워크플로](https://www.freeaivideohub.com/blog/how-to-make-an-ai-drama-series)
+- [SCMP — 중국 제작사들이 Seedance를 선호하는 이유](https://www.scmp.com/tech/tech-trends/article/3362333/how-bytedances-seedance-model-empowers-chinas-nascent-ai-comic-drama-industry)
+- [Higgsfield — 숏드라마 도구 비교 (Dreamina Drama Studio 포함)](https://higgsfield.ai/blog/best-ai-tools-micro-dramas-2026)
+- [Medium — AI 과일 드라마 제작 스택](https://medium.com/@mrhotfix/making-ai-fruit-drama-videos-in-2026-the-complete-practical-tutorial-tools-workflow-b2e68e60c4b7)
+- [플래텀 — 비글루 스튜디오 베타](https://platum.kr/archives/290732)
+- [aliteq — 숏드라마 제작 도구와 화당 비용](https://aliteq.com/how-to-make-an-ai-micro-drama)
