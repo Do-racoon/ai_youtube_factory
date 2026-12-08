@@ -71,6 +71,40 @@ AI 영상 도구는 몇 달 단위로 바뀐다. 아래는 조사 시점의 비�
 - 음성·이미지 비용은 영상에 비해 작다 (화당 몇 달러).
 - 시즌 1(16화)은 대략 **$650~1,500**. 가격은 자주 바뀌므로 테스트 컷 실제 비용으로 다시 계산한다.
 
+## 다른 선택지 (2026-12-08 추가 조사)
+
+### A. 숏드라마 올인원 스튜디오 (코딩 없이)
+
+대본을 넣으면 화 나누기, 배역·장소·소품 설정, 영상 생성까지 한 화면에서 한다. 1화 테스트를 가장 빨리 해 볼 수 있는 길.
+
+| 도구 | 특징 | 비고 |
+| --- | --- | --- |
+| Higgsfield Short Drama Studio | 대본 → 화 분할 → 배역 → 화별 영상. 시리즈 전체에서 같은 배역 유지. 내부에서 Veo·Kling·Seedance를 씀. Claude와 MCP로 연결 가능 | $14 / 4,000 크레딧부터. 데스크톱 전용 |
+| ImagineArt Drama Studio | 세로 다화 시리즈 프로젝트, 캐릭터별 외형과 AI 목소리 지정 | 영상 생성은 유료 플랜 필요 |
+| LTX Studio | 스토리보드 → 생성 → 편집을 한 작업 공간에서 | 스토리보드가 강점 |
+
+- 장점: 빠르다. 캐릭터 일관성을 도구가 관리한다.
+- 단점: 세밀한 제어가 API보다 약하고, 도구 안에 작업이 묶인다. 각 회사가 쓴 비교 글은 자기 제품을 1위로 놓으니 직접 써 보고 판단한다.
+
+### B. 영상 모델 대안
+
+| 모델 | 특징 | 비고 |
+| --- | --- | --- |
+| Seedance 2.5 (ByteDance) | 한 번에 30초 생성, 레퍼런스 최대 50개(인물·의상·장소·조명)로 캐릭터 고정 | BytePlus ModelArk API. 샷 리스트를 그대로 따르지 않고 컷을 합치는 경향 |
+| Kling 4.0 | 30초 네이티브 생성 지원 | 3.0과 기능 차이 확인 필요 |
+
+### C. 한국어 목소리 대안
+
+ElevenLabs는 다국어 품질이 좋지만, 한국어 감정 연기만 놓고 보면 국내 서비스도 비교한다.
+
+| 서비스 | 특징 |
+| --- | --- |
+| 타입캐스트 (Typecast) | 한국어 캐릭터 목소리가 많고, 감정 프리셋(기쁨·슬픔·화남·속삭임 등)과 문맥 기반 감정 자동 표현. REST API |
+| 수퍼톤 (Supertone) | 한 목소리로 한국어·영어·일본어를 같은 톤으로 낼 수 있어 다국어 더빙에 유리 |
+| 네이버 CLOVA Voice | 한국어 감정 적용 지원 |
+
+1화 대사 몇 줄을 세 서비스와 ElevenLabs로 만들어 들어 보고 하나로 정한다. 세라핀처럼 차갑게 말하다 흔들리는 연기가 기준이다.
+
 ## 영상 모델 선택 근거
 
 | 모델 | 강점 | 약점 | 우리 용도 |
@@ -121,3 +155,11 @@ AI 영상 도구는 몇 달 단위로 바뀐다. 아래는 조사 시점의 비�
 - [fal — 영상 모델 통합 API](https://fal.ai/learn/tools/ai-image-to-video-generators)
 - [techsy — AI 영상 API 제공사 비교](https://techsy.io/en/blog/best-ai-video-providers)
 - [ElevenLabs API 요금](https://elevenlabs.io/ko/pricing/api)
+- [Higgsfield — 숏드라마 도구 비교](https://higgsfield.ai/blog/best-ai-tools-micro-dramas-2026)
+- [Higgsfield Short Drama Studio 소개](https://higgsfield.ai/blog/higgsfield-short-drama-studio)
+- [ImagineArt AI Drama Studio](https://www.imagine.art/ai-drama-studio)
+- [Seedance 2.5 공식 소개](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5)
+- [CineD — Seedance 2.5 API 공개](https://www.cined.com/bytedance-seeda)
+- [Kittl — Seedance 2.5 테스트](https://www.kittl.com/blogs/?p=26160)
+- [타입캐스트 — 감정 표현 TTS API 비교](https://typecast.ai/kr/learn/?p=7999)
+- [수퍼톤 API](https://www.supertone.ai/ko/api)
