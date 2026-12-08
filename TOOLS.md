@@ -22,6 +22,31 @@ AI 영상 도구는 몇 달 단위로 바뀐다. 아래는 조사 시점의 비�
 
 **우리 결정 (테스트 전 가설):** Dreamina에서 Nano Banana 계열 이미지 + Seedance 2.5로 1화 테스트 컷을 만든다. 한국어 대사 품질이 모자라면 대사만 타입캐스트/ElevenLabs로 만들어 립싱크한다. 결과가 좋으면 그대로 가고, 반복 작업이 늘어나면 아래 API 공장으로 옮긴다.
 
+## 예산 (Dreamina + Seedance 기준, 2026-12-08 추정)
+
+### 단가 근거 (미국 가격 기준, 한국 결제 가격은 가입 시 확인)
+
+- Dreamina 요금제: Basic $15/월(1,575 크레딧), Standard $36, Advanced $79부터, Ultra $520.
+- 720p 크레딧 소모: Seedance 2.5 초당 37, Seedance 2.0 초당 17, 2.0 Fast 초당 8.
+- 실제 초당 단가(Seedance 2.5): Basic 약 $0.36, Standard 약 $0.28, Advanced 약 $0.20, Ultra 약 $0.17. 큰 요금제일수록 싸다.
+- 무료 플랜은 워터마크가 붙고 상업 이용이 안 된다. 수익화하려면 유료 플랜이 필요하다.
+
+### 1화 비용
+
+- 완성본 85초, 버리는 분량 포함 3~4배 생성 → 약 300초.
+- 전부 Seedance 2.5 (Advanced 기준): 약 $60.
+- **절약형:** 대사·감정 클로즈업(약 40%)만 2.5, 나머지 이동·풍경 컷은 2.0 → 약 **$40**.
+
+### 단계별 예산 (1달러 = 약 1,400원 가정)
+
+| 단계 | 내용 | 월 비용 |
+| --- | --- | --- |
+| ① 테스트 (첫 달) | Dreamina Standard + 목소리 무료 체험으로 캐릭터 시트와 1화 일부 장면 | 약 $36~50 (5~7만 원) |
+| ② 본 제작 | 주 1화 = 월 4화. 영상 $160~240 + 목소리(타입캐스트 Pro 39,000원 또는 ElevenLabs $22) + 음악·편집 소액 | 약 $200~300 (28~42만 원) |
+| 시즌 1 합계 | 16화 영상 $650~1,000 + 부대비용 | 약 **100~160만 원** |
+
+- 1화 테스트 실비를 보고 다시 계산한다. 다시 생성하는 횟수가 예산을 가장 크게 흔든다.
+
 ## 제작 순서와 단계별 도구 (초기 조사, 위 결론이 우선)
 
 | 단계 | 하는 일 | 1순위 | 대안 |
@@ -188,3 +213,7 @@ ElevenLabs는 다국어 품질이 좋지만, 한국어 감정 연기만 놓고 �
 - [Medium — AI 과일 드라마 제작 스택](https://medium.com/@mrhotfix/making-ai-fruit-drama-videos-in-2026-the-complete-practical-tutorial-tools-workflow-b2e68e60c4b7)
 - [플래텀 — 비글루 스튜디오 베타](https://platum.kr/archives/290732)
 - [aliteq — 숏드라마 제작 도구와 화당 비용](https://aliteq.com/how-to-make-an-ai-micro-drama)
+- [Zemith — Dreamina 요금제와 초당 단가](https://www.zemith.com/en/learn/dreamina-pricing)
+- [Dreamina — Seedance 크레딧 소모](https://dreamina.capcut.com/seedance/seedance-price)
+- [aliteq — Dreamina 무료 플랜 상업 이용 제한](https://aliteq.com/how-to-use-seedance)
+- [타입캐스트 — 개인 요금제](https://typecast.ai/kr/learn/ai-voice-copyright-checklist-2/)
