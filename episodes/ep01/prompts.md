@@ -1,0 +1,118 @@
+# 1화 무료 테스트 프롬프트
+
+- 목적: 돈을 쓰기 전에 ① 캐릭터가 같은 얼굴로 유지되는지 ② 츤데레 표정(차가움 → 당황)이 나오는지 ③ 한국어 대사 음성이 어울리는지 확인.
+- 프롬프트는 영어가 결과가 더 안정적이라 영어로 쓰고, 한국어 설명을 붙였다.
+- 실존 인물·배우·작품 이름은 넣지 않는다 (GUIDELINES.md 5장).
+- 결과는 아래 "기록" 칸에 남긴다: 몇 번 만에 됐는지, 무엇을 고쳤는지.
+
+## 무료로 쓸 수 있는 곳 (2026-12 기준, 계정에서 실제 수치 확인)
+
+| 도구 | 무료 한도 | 테스트 용도 |
+| --- | --- | --- |
+| Dreamina | 매일 무료 크레딧 (미국 120, 지역마다 다름) | 캐릭터 시트(Seedream), 영상(Seedance 2.0 / 2.0 Fast) |
+| Kling | 매일 또는 매월 66 크레딧 (계정마다 다르다는 보고) | 같은 장면을 Kling으로 비교 |
+| 타입캐스트 | 월 15,000 크레딧, 상업 이용 불가 | 세라핀·엘리안 목소리 후보 |
+| ElevenLabs | 무료 플랜 | 목소리 비교 |
+
+- 무료 결과물에는 워터마크가 붙고 상업 이용이 안 된다. 테스트 전용이며 업로드하지 않는다.
+- Seedance 2.5는 1초에 37 크레딧이라 무료로는 사실상 못 쓴다. 무료 테스트는 2.0으로 하고, 2.5와의 차이는 유료 첫 달에 확인한다.
+
+---
+
+## 1단계. 캐릭터 시트 (이미지, Dreamina Seedream)
+
+### 세라핀
+
+```
+Character reference sheet, photorealistic, cinematic period drama look.
+An original fictional woman, 25 years old, waist-length straight silver-white hair,
+pale grey eyes, tall and slender, composed and aloof posture.
+Deep navy medieval-renaissance riding outfit with fine silver embroidery,
+silver cloak, long dark leather gloves.
+Layout: full-body front view, side view, back view,
+plus three face close-ups: cold neutral, flustered with pink blush, eyes holding back tears.
+Same face in every view. Soft natural window light, plain light grey background.
+No text, no logo, no watermark.
+```
+
+### 엘리안
+
+```
+Character reference sheet, photorealistic, cinematic period drama look.
+An original fictional man, 22 years old, messy dark brown hair, grey-green eyes,
+slim build, quick playful smile.
+Worn linen shirt with rolled-up sleeves, brown leather work apron,
+oil smudges on his fingers.
+Layout: full-body front view, side view, back view,
+plus three face close-ups: teasing grin, surprised, serious and puzzled.
+Same face in every view. Warm workshop light, plain light grey background.
+No text, no logo, no watermark.
+```
+
+### 소품: 손난로와 태엽 새
+
+```
+Product reference sheet, photorealistic.
+Two handmade objects by the same craftsman, brass, aged wood and leather:
+1) a palm-sized round brass clockwork hand warmer with visible small gears and a hinged lid,
+   faint warm steam rising;
+2) a small brass clockwork songbird with riveted metal feathers and a wind-up key on its back.
+Same materials and craftsmanship on both. Front and three-quarter views, plain dark background.
+No text, no logo.
+```
+
+- 뚜껑 안쪽 'E.R.' 각인은 이미지 모델이 글자를 자주 틀린다. 나중에 편집에서 합성하는 편이 확실하다.
+
+---
+
+## 2단계. 핵심 장면 키프레임 (이미지)
+
+캐릭터 시트를 레퍼런스로 넣고 만든다. 이 이미지가 영상의 첫 프레임이 된다.
+
+### 장면 A: 눈이 마주치는 순간 (1화 S4)
+
+```
+Vertical 9:16, photorealistic period drama still.
+Candlelit village ballroom at night, warm golden light, blurred dancing guests behind.
+[Seraphine reference] stands still with a small brass clockwork bird perched on her shoulder.
+[Elian reference] has just rushed in and stopped right in front of her, slightly out of breath.
+Their eyes meet. Medium close-up two-shot, shallow depth of field, subtle film grain.
+```
+
+---
+
+## 3단계. 영상 (Seedance 2.0 무료 / Kling 무료로 같은 장면 비교)
+
+장면 A 키프레임을 첫 프레임으로 넣는다. 5초.
+
+```
+Their eyes stay locked. Her composed face slowly breaks:
+a soft pink blush rises on her cheeks and she parts her lips but says nothing.
+A thin layer of white frost slowly spreads over the brass bird's feathers on her shoulder.
+He tilts his head with a small curious smile.
+Very slow push-in toward her face. Candlelight flickers. No camera shake.
+```
+
+- 확인할 것: 세라핀 얼굴이 시트와 같은가 / 차가운 얼굴 → 당황한 얼굴 변화가 보이는가 / 서리가 새에만 끼는가.
+- 안 되면: 같은 프롬프트로 2번 더 → 그래도 안 되면 서리와 표정 변화를 두 컷으로 나눈다.
+
+---
+
+## 4단계. 목소리 (타입캐스트 / ElevenLabs 무료)
+
+같은 대사로 후보 목소리를 비교한다.
+
+| 인물 | 대사 | 연기 지시 |
+| --- | --- | --- |
+| 세라핀 | 마력도 없는 남자와 춤을? 사양하지. | 차갑고 또렷하게, 끝이 살짝 떨림 |
+| 세라핀 | …바보. 왜 그 말이 나와. | 혼잣말, 거의 울 것 같은 작은 목소리 |
+| 엘리안 | 다행이네요. 저도 얼음 조각하고는 안 춥니다. | 여유 있게 웃으며 |
+| 엘리안 | 얘가 예쁜 걸 보면 꼭 저래요. | 가볍고 다정하게, 본인은 의미를 모름 |
+
+---
+
+## 기록
+
+| 날짜 | 단계 | 도구·모델 | 시도 횟수 | 결과 / 고친 점 |
+| --- | --- | --- | --- | --- |
+| | | | | |
