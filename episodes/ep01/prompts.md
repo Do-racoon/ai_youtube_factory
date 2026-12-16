@@ -118,3 +118,12 @@ Very slow push-in toward her face. Candlelight flickers. No camera shake.
 | 2026-12-15 | 캐릭터 시트 | ChatGPT 이미지 | 세라핀 약 6회, 엘리안 1회 | 실사 → 아이돌 비주얼 → 반실사 2.5D로 방향 전환 후 확정. 실존 아이돌 이름은 프롬프트에 넣지 않음 |
 | 2026-12-16 | 키프레임 S4 | ChatGPT 이미지 (시트 2장 첨부) | 1회 | 두 사람 얼굴 유지 성공. 엘리안 손이 새보다 목 쪽으로 뻗은 듯 보임 |
 | 2026-12-16 | 영상 S4 5초 | Kling 4.5 Preview, 480p Draft, 무료 20크레딧 | 1회 | 성공: 얼굴 유지, 새를 집는 동작, 시선 회피, 서리, 느린 줌인 모두 나옴. 아쉬움: 끝부분 볼 홍조가 과하게 진함, 새 전체가 하얗게 얼어 은색 새처럼 보임, 480p·워터마크. Draft는 14일 안에 최종본으로 변환 가능 |
+| 2026-12-16 | 영상 S4 5초 (2차) | Kling 4.5 Preview, 480p Draft, 무료 20크레딧 | 1회 | 성공: 홍조를 "아주 옅게, 붉은 반점 없이", 서리를 "날개 끝에만, 새는 놋쇠색 유지"로 지시하니 둘 다 자연스럽게 나옴. 세라핀이 눈을 반쯤 내리깔고 고개를 돌리는 츤데레 연기 좋음. **S4 채택 후보** |
+
+### S4 영상 프롬프트 (2차, 채택)
+
+```
+Their eyes stay locked for a moment. He gently picks up the small brass clockwork bird from her shoulder with his fingertips and smiles. She stays still, trying to keep a cold proud face, then glances away. Her skin tone stays natural: only a very faint, barely visible rosy tint on her cheeks, no red patches. A delicate thin line of white frost forms only on the tips of the bird's wing feathers; the bird stays mostly brass gold. Candlelight flickers, guests keep dancing softly in the background. Very slow push-in toward her face. Subtle natural motion, no camera shake.
+```
+
+- 교훈: 감정 표현(홍조·서리)은 "아주 옅게", "끝에만", "원래 색 유지"처럼 범위를 좁혀야 과하지 않다.
