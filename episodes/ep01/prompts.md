@@ -79,56 +79,55 @@ Candlelit village ballroom at night, warm golden light, blurred dancing guests b
 Their eyes meet. Medium close-up two-shot, shallow depth of field, subtle film grain.
 ```
 
-### 오프닝 안: 작은 새의 비행 (2026-12-17)
+### 3차 대본 프롬프트 (2026-12-17, 구도 먼저)
 
-GUIDELINES.md 3-1에 따라 첫 줄에 샷 크기·앵글·카메라를 먼저 쓴다. 모든 샷에 공통으로 붙일 꼬리말:
+GUIDELINES.md 3-1에 따라 첫 줄에 샷 크기·앵글·카메라를 먼저 쓴다. 모든 샷 끝에 붙일 꼬리말:
 `Semi-realistic 2.5D anime-influenced style, soft painterly lighting, vertical 9:16. No text, no captions, no watermark.`
 
-**O1 — 공방 창에서 출발 (키프레임 + 영상)**
+**S1-a 하늘에서 내려오는 새**
 ```
-Extreme wide shot, high angle, camera locked then begins to follow the bird.
-A snowy northern medieval town at dusk, blue snow and warm window lights. In the foreground, the open attic window of a cluttered inventor's workshop under a low roof. A small brass clockwork bird with gear-jointed wings hops onto the sill and takes off into the sky.
+Extreme wide shot, high angle, aerial.
+A snowy night sky between soft clouds. A small brass clockwork bird with gear-jointed wings descends through falling snow. Far below, snowy mountain slopes and a grand palace with glowing golden windows.
 ```
-영상: `The bird takes off from the windowsill and flies away over the rooftops; the camera tilts up and starts to follow it. Snowflakes drift. Smooth, no shake.`
+영상: `The camera follows behind the bird as it dives down through the clouds toward the palace; starts high in the clouds, ends with the palace roofs filling the frame. Smooth, no shake.`
 
-**O2 — 새를 따라 비행**
+**S1-b 창을 통과**
 ```
-Wide shot from directly behind the small brass clockwork bird in flight, follow camera, aerial.
-Snowy rooftops and chimneys glide past below. In the distance, a grand palace with every window glowing gold sits on a hill.
+Medium shot, eye level, follow camera.
+A tall arched palace window slightly open, warm golden light and waltz music spilling out into the snowy night. The small brass bird flies straight through the gap.
 ```
-영상: `Starts close behind the bird above the rooftops, glides forward fast and smoothly, ends with the glowing palace filling the upper half of the frame.`
+영상: `The bird flies through the open window and the camera passes through right behind it into the warm candlelit interior.`
 
-**O3 — 궁전 설정 샷**
-```
-Extreme wide establishing shot, low angle, crane up.
-A grand palace at night, tall arched windows glowing, horse-drawn carriages arriving in the snow, guests in winter cloaks. A tiny brass bird darts into a slightly open high arched window.
-```
-영상: `Camera starts low behind the arriving carriages and cranes up along the palace facade, following the tiny bird until it slips through the open high window.`
-
-**O4 — 연회 시작**
+**S1-c 연회 시작 (설정 샷)**
 ```
 Wide shot, top-down from chandelier height, very slow descent.
-A candlelit palace ballroom, the first waltz begins: couples in a wide circle, gowns opening like flowers. The small brass bird glides across the frame under the chandeliers.
+A candlelit palace ballroom; the first waltz begins, couples turning in a wide circle, gowns opening like flowers. The tiny brass bird glides across the frame under the chandeliers toward an upper floor.
 ```
 
-**O5 — 회랑의 세라핀 (캐릭터 시트 첨부, 핵심 키프레임)**
+**S1-d 창가의 세라핀 (캐릭터 시트 첨부, 핵심 키프레임)**
 ```
 Medium shot, slightly low angle, camera locked.
-An upper gallery balcony inside the palace ballroom, in soft shadow. [Seraphine reference] stands alone at the carved stone railing, quietly looking down at the dancing hall below, calm and unreadable. The small brass clockwork bird lands on her shoulder; she does not flinch, her eyes slide slightly toward it. Warm light rises from the hall below onto her face, cool blue shadow behind her. Shallow depth of field.
+A small, dim, high room in the palace with a large window overlooking the glowing ballroom far below. [Seraphine reference] leans alone at the window sill, quietly looking down at the party, lonely. The small brass clockwork bird lands softly on the sill beside her hand. Faint frost on the window glass. Warm light from below on her face, cool blue moonlight behind her.
 ```
-영상: `The bird glides in from the left and lands softly on her shoulder. She stays still; only her eyes move toward the bird, then back down to the hall. Her expression stays cool. No blush.`
+영상: `The bird glides in and lands on the sill beside her. She does not startle; her eyes slide toward it and a very small, soft smile appears for the first time. No blush.`
 
-**O6 — 머리글자 인서트**
+**S2 손 위의 새 (인서트)**
 ```
 Extreme close-up, eye level, locked.
-On a woman's navy embroidered shoulder, the brass clockwork bird's wing joint, with tiny engraved initials "E.R." catching the candlelight. Her silver hair blurred at the edge of frame.
+A woman's bare pale hands, with tiny white frost crystals on the fingertips, gently cupping a small warm brass clockwork bird. Soft amber glow from inside the bird's gears.
 ```
-- 글자는 모델이 틀리게 그리기 쉽다. 틀리면 편집에서 글자만 합성한다.
+영상: `Where the bird touches her fingers, the frost slowly melts into tiny droplets. The bird tilts its head.`
 
-**O7 — 세라핀의 시점**
+**S2 외로움 (방의 크기)**
 ```
-POV shot from the upper gallery, high angle looking down, very slow push-in.
-Through the carved railing, in the crowded ballroom below, a young man with messy dark brown hair and a leather apron over a stained shirt bursts in through the side door, slightly out of breath, looking up and around searching for something.
+Wide shot, high angle, locked.
+A large, mostly empty, dim palace room. [Seraphine reference] sits small and alone by the tall window, a tiny brass bird in her hands. Golden light and blurred dancers visible far below through the glass. Frost slowly spreading across the window panes.
+```
+
+**S4 마주침 (어깨 너머)**
+```
+Over-the-shoulder shot from behind Seraphine's hooded shoulder, eye level, locked.
+A dim back corridor of the palace, golden light leaking from a door gap. Around the corner, [Elian reference] has just run in and stopped short, out of breath, sleeves rolled up, oil on his fingers, leather apron. He looks straight at her.
 ```
 
 ---
