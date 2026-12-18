@@ -173,6 +173,19 @@ Very slow push-in toward her face. Candlelight flickers. No camera shake.
 | 2026-12-16 | 키프레임 S0 콜드 오픈 | ChatGPT 이미지 (시트가 있는 기존 대화에서 이어서) | 3회 | 1차: 턱을 너무 치켜들고 서리가 번개처럼 보임 → 사용자 피드백: "얼굴에서 눈이 제일 중요. 그의 행동 하나하나를 보고 있다는 게 더 부끄러운 행동". 2차: 고개 수평 + 전경에 흐린 엘리안 어깨, 시선 고정 → 방향은 맞지만 전신이라 눈이 안 보임. 3차: 가슴 위 클로즈업, 또렷한 눈이 엘리안을 좇고 입은 차갑게 → **채택 후보** (`assets/keyframes/ep01_s0_cold_open_v3.png`, 1·2차도 같은 폴더에 보관). 프롬프트 요점: "her eyes give her away", "No blush", 서리는 "matte white, NOT glowing, NOT lightning" |
 | 2026-12-16 | 키프레임 S3 인서트 (녹은 서리) | ChatGPT 이미지 | 1회 | 그녀가 떠난 빈자리, 서리 가장자리가 물방울로 녹고 가운데만 하얗게 남음. 위쪽에 떠나는 코트 자락과 부츠, 뒤에 엘리안. 부끄러움을 표정 대신 이 컷으로 보여 줌 → **채택 후보** (`assets/keyframes/ep01_s3_melted_frost_v1.png`) |
 | 2026-12-16 | 영상 S0 5초 | Kling 4.5 Preview, 480p Draft, 무료 20크레딧 (남은 크레딧 6) | 1회 | 첫 프레임: `ep01_s0_cold_open_v3.png`. 무료 대기열이라 "1시간 이상" 대기 안내. 프롬프트: "She speaks one short cold sentence, lips moving calmly, her face composed and proud, head level. Her large clear eyes stay locked on the young man in the blurred foreground; as he shifts slightly, her eyes follow his every small movement, betraying her attention. She does not blush. Near the end, a few delicate matte-white frost crystals quietly form along the silver embroidery of her collar. Background guests stop and turn toward her. Candlelight flickers. Very slow push-in toward her eyes. Subtle natural motion, no camera shake." 결과(약 25분 대기): 얼굴·머리·의상 유지 좋음, 홍조 없음. 처음 1초는 입을 벌려 말하는데 차갑다기보다 살짝 비웃는 미소에 가까움. 이후 입을 다물고 눈이 옆(엘리안 쪽)을 향하며, 엘리안 어깨가 화면 밖으로 빠지는 동안 시선이 따라감 → "눈이 들킨다"는 연출은 절반 정도 나옴. 옷깃 서리: 브라우저 미리보기에선 놓쳤으나, 내려받은 원본을 보니 4초 무렵부터 옷깃 가장자리에 하얀 서리가 맺힘(정정). 3.5초 이후 동작은 거의 정지. Kling이 효과음/음성 트랙도 생성함(확인 필요). **5초 전체를 S0에 쓸 수 있음** |
+| 2026-12-17 | 키프레임 S1-d 창가와 새 (3차 대본) | ChatGPT 이미지 (시트가 있는 기존 대화) | 1회 | 높은 아치 창, 아래로 금빛 연회장, 창턱의 새, 첫 미소, 창유리 서리. 시선이 새보다 약간 아래 → 영상에서 눈이 새로 옮겨 가게 보완. **채택** (`assets/keyframes/ep01_s1d_window_bird_v1.png`) |
+| 2026-12-18 | 키프레임 S2 손 위의 새 | ChatGPT 이미지 | 1회 | 맨손으로 새를 감싼 익스트림 클로즈업, 벗어 둔 장갑, 톱니 사이 호박색 빛. **채택 후보** |
+| 2026-12-18 | 키프레임 S2 외로운 방 (와이드) | ChatGPT 이미지 | 1회 | 방 구석 위에서 내려다본 넓은 방, 책장·꺼진 벽난로, 창가에 작게 앉은 세라핀, 바닥으로 번지는 서리. **채택 후보** |
+| 2026-12-18 | 키프레임 S1-a 하늘의 새 | ChatGPT 이미지 | 1회 | 눈 내리는 밤하늘의 작은 새, 아래로 설산과 첨탑 궁전, 등불 단 마차 행렬. **채택 후보** |
+| 2026-12-18 | 키프레임 S1-b 창 통과 | ChatGPT 이미지 | 2회 | 1차: 새가 카메라를 향해 날아 나오는 그림(방향 반대). 2차: "FROM BEHIND, flying INTO the room" 강조해 재생성 → 뒷모습은 맞으나 새 모양이 부엉이처럼 둥글어짐. 짧은 컷이라 2차 채택 후보 |
+| 2026-12-18 | 키프레임 S1-c 연회장 탑뷰 | ChatGPT 이미지 | 1회 | 샹들리에 높이에서 내려다본 왈츠 원, 겨울색 드레스, 가운데 작은 새. **채택 후보** |
+| 2026-12-18 | 키프레임 S3 하인 계단 | ChatGPT 이미지 | 1회 | 로우 앵글 나선 계단, 후드 쓴 세라핀이 새를 안고 내려옴, 계단마다 서리 발자국. **채택 후보** |
+| 2026-12-18 | 키프레임 S4 복도 마주침 (어깨 너머) | ChatGPT 이미지 | 1회 | 전경에 흐린 후드와 은발, 정면에 놀란 엘리안(공구·빛 잃은 마력석). 얼굴 시트와 일치. **채택 후보** |
+| 2026-12-18 | 키프레임 S4 새 낚아채기 | ChatGPT 이미지 | 1회 | 옆에서 본 투샷, 손 내민 엘리안, 새를 가슴에 끌어안고 어깨를 돌린 세라핀, 시선은 그에게. **채택 후보** |
+| 2026-12-18 | 키프레임 S4 엘리안 "손이 많이 차시네요" | ChatGPT 이미지 | 1회 | 목 뒤를 긁으며 부드럽게 웃는 엘리안, 화면 아래 새를 쥔 그녀의 손. **채택 후보** |
+| 2026-12-18 | 키프레임 S4 바닥 서리 | ChatGPT 이미지 | 1회 | 바닥 높이, 그녀 부츠에서 나뭇가지처럼 뻗는 흰 서리, 맞은편에 엘리안의 작업 부츠. 번개처럼 보이지 않음. **채택 후보** |
+| 2026-12-18 | 키프레임 S5 "…내일?" | ChatGPT 이미지 | 1회 | 위에서 본 클로즈업, 후드가 흘러내린 채 새를 내려다보는 놀라고 설레는 얼굴, 발밑 서리 반쯤 녹음. **채택 후보** |
+- 2026-12-18 이후 생성분은 사용자 지시로 즉시 내려받지 않고 브라우저 메모리에 보관, 나중에 한 번에 로컬 저장.
 
 ### S4 영상 프롬프트 (2차, 채택)
 
