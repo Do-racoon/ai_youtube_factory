@@ -5,6 +5,7 @@
 - 키프레임 위치: `https://raw.githubusercontent.com/Do-racoon/ai_youtube_factory/main/assets/keyframes/<파일명>`
 - 규칙: `보류`와 `저장 대기`는 건너뛴다. 위에서부터 `대기` 상태인 줄을 순서대로 처리한다. 처리 후 상태를 `완료 (날짜, 한 줄 평가)` 또는 `실패 (이유)`로 고친다.
 - 프롬프트 공통 꼬리말: `Keep faces, hair and outfits exactly the same. No blush. Subtle natural motion, no camera shake. Semi-realistic 2.5D anime-influenced style.`
+- **검수 (필수):** 영상마다 GUIDELINES.md "3-2. 생성물 검수" 체크리스트(손, 프롬프트 일치, 인물 위치, 캐릭터 일관성, 홍조, 글자)로 0.5초·2.5초·4.8초 프레임을 확인한다. 걸리면 고칠 점을 프롬프트 끝에 `IMPORTANT FIXES: ...`로 덧붙여 **크레딧이 남아 있으면 1회 재생성**한다(그날 만드는 컷 수가 줄어도 됨). 상태 칸에 문제와 재생성 여부를 적는다.
 - 새는 살아 있는 새처럼: 짧고 빠른 고개 꺾기, 갸웃, 콕콕 쪼기, 깃털 털기, 폴짝 뛰기.
 
 | 순서 | 컷 | 시작 프레임 | 끝 프레임 | 프롬프트 | 상태 |
