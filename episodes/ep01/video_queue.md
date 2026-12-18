@@ -3,7 +3,7 @@
 - 도구: Google Flow (https://flow.google.com), 프로젝트 "12월 18 - 10:57" (https://flow.google.com/project/8eaa9700-6d81-45f9-a5a0-81034904e7b9)
 - 설정: 동영상 · 프레임 모드 · 9:16 · Omni 1.2 Flash · 720p · 5초 · x1 = 15크레딧. 무료는 하루 50크레딧이라 **하루 3개**.
 - 키프레임 위치: `https://raw.githubusercontent.com/Do-racoon/ai_youtube_factory/main/assets/keyframes/<파일명>`
-- 규칙: `보류`는 건너뛴다. 위에서부터 `대기` 상태인 줄을 순서대로 처리한다. 처리 후 상태를 `완료 (날짜, 한 줄 평가)` 또는 `실패 (이유)`로 고친다.
+- 규칙: `보류`와 `저장 대기`는 건너뛴다. 위에서부터 `대기` 상태인 줄을 순서대로 처리한다. 처리 후 상태를 `완료 (날짜, 한 줄 평가)` 또는 `실패 (이유)`로 고친다.
 - 프롬프트 공통 꼬리말: `Keep faces, hair and outfits exactly the same. No blush. Subtle natural motion, no camera shake. Semi-realistic 2.5D anime-influenced style.`
 - 새는 살아 있는 새처럼: 짧고 빠른 고개 꺾기, 갸웃, 콕콕 쪼기, 깃털 털기, 폴짝 뛰기.
 
@@ -23,6 +23,20 @@
 | 12 | S5 "…내일?" | ep01_s5_tomorrow_v1.png | - | Close-up, high angle, very slow pull-out. Alone in the corridor she looks down at the bird in her hands, stunned and quietly hopeful; the frost around her boots melts into droplets; the bird tilts its head up at her. | 보류 (2026-12-18 대본 변경으로 컷 없어짐, 만들지 말 것) |
 | 13 | S4 낚아채기 1/2 (새 폴짝) | ep01_s4_snatch_v1.png | - | Medium two-shot, side view, camera locked. The bird suddenly hops out of her hands toward the inventor's open palm; her eyes widen. | 보류 (2026-12-18 대본 변경으로 컷 없어짐, 만들지 말 것) |
 | 14 | S4 실언 클로즈업 | ep01_s0_cold_open_v3.png | - | Close-up over his blurred shoulder, very slow push-in. Her lips move coldly as she says one short line, face composed and proud, but her large eyes follow his every small movement. Near the end, delicate matte-white frost crystals form along the silver embroidery of her collar. | 보류 (2026-12-18 대본 변경으로 컷 없어짐, 만들지 말 것) |
+| 15 | S3 노크 (3인칭 와이드) | ep01_n1_knock_v1.png | - | Wide shot, camera locked. A knock on the heavy door; she spins around from the window and freezes, staring at the door, hand at her collar. The bird on her shoulder snaps its head toward the door and tilts it. | 저장 대기 (키프레임이 저장소에 올라오면 대기로 바꿈) |
+| 16 | S3 매무새 정돈 (3인칭) | ep01_n2_tidy_v1.png | - | Medium shot, camera locked. Flustered, she quickly straightens her coat collar and tucks her silver hair behind her ear, pressing her lips tight; the bird on her shoulder watches, head tilting left and right. | 저장 대기 |
+| 17 | S3 문틈 (1인칭·세라핀) | ep01_n2b_pov_door_gap_v1.png | - | First-person POV through her eyes, camera locked. Her hand slowly opens the heavy door a few centimeters; through the gap the young man's grey eye and messy brown hair appear in lantern light; the bird's wing flickers at the bottom of frame and darts out through the gap. | 저장 대기 |
+| 18 | S4 튀어나옴 (3인칭) | ep01_n3_burst_out_v1.png | - | Medium shot from the corridor, camera locked. The bird shoots out of the door gap and she stumbles out after it, reaching for it, nearly bumping into the young man; they freeze face to face, very close. | 저장 대기 |
+| 19 | S4 그가 본 그녀 (1인칭·엘리안) | ep01_n5_pov_elian_sees_her_v1.png | - | First-person POV through his eyes, very close, camera locked. She keeps her chin up and a proud face, but her eyes dart aside; only the tips of her ears turn faintly pink. His oily hand lowers slowly at the bottom of frame. | 저장 대기 |
+| 20 | S4 다시 낚아챔 (3인칭) | ep01_n6_snatch_room_v1.png | - | Medium two-shot, side view, camera locked. The bird hops eagerly toward his open palm; she snatches it back mid-air and wraps it to her chest, turning her shoulder away, chin raised, saying one haughty line. He freezes, half amused. | 저장 대기 |
+| 21 | S4 품 속 도도 (1인칭·세라핀) | ep01_n7_pov_her_dodo_peek_v1.png | - | First-person POV looking down at her own arms, camera locked. The bird pokes its head out, does two quick head jerks toward the young man, then snuggles back into her arms; the frost on her fingertips melts into droplets. | 저장 대기 |
+| 22 | S4 밝은 인사 (3인칭) | ep01_n8b_elian_greet_v1.png | - | Medium shot, camera locked. He snaps his fingers as he remembers, then greets her brightly with a big open smile, hand on his chest in a clumsy friendly bow, the other hand waving. | 저장 대기 |
+| 23 | S4 날개깃 이름 (1인칭·세라핀) | ep01_n8_pov_wing_name_v1.png | - | First-person POV extreme close-up, camera locked. Her fingers gently spread one brass wing open, revealing an engraved signature on the inner feathers; candle light glints along it. | 저장 대기 |
+| 24 | S4 새를 내밂 (3인칭) | ep01_n9_offer_v1.png | - | Medium two-shot, camera locked. Sulkily she holds the bird out on her palm; the bird refuses to move and leans toward her; he laughs helplessly, scratching his head, and says something kind. | 저장 대기 |
+| 25 | S4 멀어지는 그 (1인칭·세라핀) | ep01_n10_pov_walk_away_v1.png | - | First-person POV from her doorway, camera locked. Her hands hold the bird at the bottom of frame; down the corridor he walks away, turning back to wave cheerfully. | 저장 대기 |
+| 26 | S5 팔짝 (3인칭) | ep01_n11_jump_v1.png | - | Medium shot inside her room, camera locked. The door closes behind her; she does a small happy jump on the spot hugging the bird, her proud face breaking into an embarrassed grin. | 저장 대기 |
+| 27 | S5 도도의 노래 (1인칭·도도) | ep01_n12_pov_dodo_sings_v1.png | - | First-person POV through the bird's eyes from her palm, low angle. She looks down softly and calls its name; the view bobs as the bird hops and sings happily. | 저장 대기 |
+| 28 | S5 따뜻한 손 (1인칭·세라핀) | ep01_n13_pov_warm_hands_v1.png | - | First-person POV looking down at her own hands, very slow push-in. Not a single frost crystal remains on her hands; a soft amber glow from the bird spreads into her palms. | 저장 대기 |
 
 ## 완료 기록
 
