@@ -130,6 +130,18 @@ Over-the-shoulder shot from behind Seraphine's hooded shoulder, eye level, locke
 A dim back corridor of the palace, golden light leaking from a door gap. Around the corner, [Elian reference] has just run in and stopped short, out of breath, sleeves rolled up, oil on his fingers, leather apron. He looks straight at her.
 ```
 
+
+### 프롤로그 영상 프롬프트 (2026-12-18, Flow용)
+
+새는 '살아 있는 새'처럼: 짧고 빠른 고개 꺾기(head jerks), 갸웃(head tilt), 콕콕 쪼기(pecking), 깃털 털기, 폴짝 뛰기. 기계라는 티는 목 톱니가 째깍 돌아가는 것으로만.
+
+- **P1→P2 (하늘 → 외벽):** `Aerial follow shot. The small slim brass clockwork finch glides down through falling snow, flaps twice, banks sharply and flies up along the palace wall past golden windows, its little head turning left and right as it flies. Smooth continuous camera, no cuts.` (시작 P1 / 끝 P2)
+- **P3 착지:** `Medium shot from outside, camera locked. The bird lands on the snowy sill with a little hop, shakes snow off its wings, then does two quick sharp head jerks left and right, like a real bird. Behind the frosted glass the woman stays still, chin on hand.`
+- **P4 고개·콕콕:** `Extreme close-up, camera locked. The bird snaps its head sideways in quick jerky bird motions, tilts its head to look at the camera with one eye, then pecks the snow twice, tiny snow crystals flicking up. The small gear at its neck ticks as it turns. Lively, natural bird behavior.`
+- **P5 톡톡:** `Close-up from inside, camera locked. The bird leans in and taps its beak on the frosted glass three times, tap tap tap, each tap clearing a tiny spot in the frost; it tilts its head and peeks in with one green eye. Her hand in the foreground twitches.`
+- **P6 창 열기:** `Medium shot, side angle, camera locked. She looks up, hesitates for a moment, then unlatches and pushes the window open. Cold wind and snow swirl in and lift her hair. The bird hops through the gap onto the inner sill, fluffs its feathers and tilts its head up at her. Her face stays guarded and curious. No blush.`
+- **P7 (기존 창가 영상)과 이어 붙인다.** P6 끝 프레임 → P7 시작 프레임이 자연스럽도록 P6을 시작 프레임, `ep01_s1d_window_bird_v1.png`를 끝 프레임으로 넣는 방법도 시험.
+
 ---
 
 ## 3단계. 영상 (Seedance 2.0 무료 / Kling 무료로 같은 장면 비교)
@@ -188,6 +200,11 @@ Very slow push-in toward her face. Candlelight flickers. No camera shake.
 | 2026-12-18 | 영상 S1-d 창가와 새 | **Google Flow, Gemini Omni 1.2 Flash, 프레임(시작 프레임) 모드, 9:16, 720p, 5초, 무료 15크레딧** | 1회 | 약 1분 만에 완성. 얼굴·머리·의상이 키프레임과 거의 같음, 720p라 Kling 480p 초안보다 선명. 시선이 새로 옮겨 가고 미소, 새가 날개를 퍼덕임, 창밖 눈과 연회장도 움직임. 미소가 "아주 작은"보다는 큼. 오른쪽 아래 작은 별 모양 표시(무료 표식 추정). **채택 후보** |
 | 2026-12-18 | 영상 S4 새 낚아채기 (2인) | Google Flow, Omni 1.2 Flash, 같은 설정, 무료 15크레딧 | 1회 | 두 사람 얼굴·의상 5초 내내 유지. 엘리안 손짓→웃음, 세라핀은 새를 내려다봤다가 다시 그를 봄. 다만 "새가 건너가려다 낚아채는" 빠른 동작은 거의 안 나옴(이미 품에 안은 상태 유지). 동작은 컷을 나눠(새 폴짝 → 낚아챔) 다시 시도할 것. **부분 성공** |
 | 2026-12-18 | 영상 S1 오프닝 비행 (하늘→창) | Google Flow, Omni 1.2 Flash, **시작 프레임 = 하늘(S1-a), 끝 프레임 = 창 통과(S1-b v2)**, 9:16, 720p, 5초, 무료 15크레딧 | 1회 | 한 번의 연속 카메라 이동으로 구름 → 설산 위 궁전 → 정문 위를 지나 → 빛나는 아치 창 앞까지 내려옴. 컷 없이 자연스러움. 단점: 끝 프레임의 새가 부엉이처럼 둥근 모양이라 중반부터 새 모양이 바뀜(앞 컷의 날씬한 새와 다름). 끝 프레임용 창 통과 이미지를 날씬한 새로 다시 만들면 해결. **채택 후보** |
+| 2026-12-18 | 키프레임 프롤로그 P2 외벽 비행 | ChatGPT 이미지 | 1회 | 금빛 창들이 늘어선 궁전 외벽을 따라 오르는 날씬한 새, 꼭대기 탑에 어두운 창. **채택 후보** |
+| 2026-12-18 | 키프레임 P3 창턱 착지 (창 밖에서) | ChatGPT 이미지 | 1회 | 눈 쌓인 바깥 창턱에 앉은 새, 서리 낀 유리 너머 턱 괸 세라핀. **채택 후보** |
+| 2026-12-18 | 키프레임 P4 고개 돌리기·콕콕 | ChatGPT 이미지 | 1회 | 새 익스트림 클로즈업, 고개를 옆으로 꺾고 눈을 쪼는 순간, 초록 눈·태엽 열쇠·목 톱니. **채택 후보** |
+| 2026-12-18 | 키프레임 P5 유리 톡톡 (세라핀 시점) | ChatGPT 이미지 | 1회 | 고사리 모양 서리 낀 유리 너머 부리로 두드리는 새, 전경에 그녀의 손. **채택 후보** |
+| 2026-12-18 | 키프레임 P6 창을 열어 줌 | ChatGPT 이미지 | 1회 | 걸쇠를 풀고 창을 미는 세라핀, 눈발과 바람에 날리는 머리카락, 안으로 뛰어드는 새. 경계하면서도 궁금한 얼굴. **채택 후보** |
 - 2026-12-18 이후 생성분은 사용자 지시로 즉시 내려받지 않고 브라우저 메모리에 보관, 나중에 한 번에 로컬 저장.
 
 ### S4 영상 프롬프트 (2차, 채택)
