@@ -61,7 +61,7 @@ Same materials and craftsmanship on both. Front and three-quarter views, plain d
 No text, no logo.
 ```
 
-- 뚜껑 안쪽 'E.R.' 각인은 이미지 모델이 글자를 자주 틀린다. 나중에 편집에서 합성하는 편이 확실하다.
+- 뚜껑 안쪽 'E.T.' 각인은 이미지 모델이 글자를 자주 틀린다. 나중에 편집에서 합성하는 편이 확실하다.
 
 ---
 
