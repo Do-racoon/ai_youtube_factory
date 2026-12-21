@@ -11,9 +11,9 @@
 
 | 순서 | 컷 | 시작 프레임 | 끝 프레임 | 프롬프트 | 상태 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | P3 창턱 착지 | ep01_p3_sill_landing_v1.png | - | Medium shot from outside, camera locked. The small brass clockwork finch lands on the snowy sill with a little hop, shakes snow off its wings, then does two quick sharp head jerks left and right, like a real bird. Behind the frosted glass the woman stays still, chin on hand. | 대기 |
-| 2 | P4 고개·콕콕 | ep01_p4_peck_headturn_v1.png | - | Extreme close-up, camera locked. The bird snaps its head sideways in quick jerky bird motions, tilts its head to look at the camera with one eye, then pecks the snow twice, tiny snow crystals flicking up. The small gear at its neck ticks as it turns. Lively, natural bird behavior. | 대기 |
-| 3 | P5 유리 톡톡 | ep01_p5_tap_glass_v1.png | - | Close-up from inside, camera locked. The bird leans in and taps its beak on the frosted glass three times, tap tap tap, each tap clearing a tiny spot in the frost; it tilts its head and peeks in with one green eye. Her hand in the foreground twitches. | 대기 |
+| 1 | P3 창턱 착지 | ep01_p3_sill_landing_v1.png | - | Medium shot from outside, camera locked. The small brass clockwork finch lands on the snowy sill with a little hop, shakes snow off its wings, then does two quick sharp head jerks left and right, like a real bird. Behind the frosted glass the woman stays still, chin on hand. | 완료 (2026-12-21, 착지→날개 털며 눈 털기→고개 좌우 돌림 OK, 창 안 여자 그대로·홍조 없음, 카메라 고정) |
+| 2 | P4 고개·콕콕 | ep01_p4_peck_headturn_v1.png | - | Extreme close-up, camera locked. The bird snaps its head sideways in quick jerky bird motions, tilts its head to look at the camera with one eye, then pecks the snow twice, tiny snow crystals flicking up. The small gear at its neck ticks as it turns. Lively, natural bird behavior. | 완료 (2026-12-21, 고개 꺾기·카메라 쪽 한쪽 눈 응시·눈 콕 쪼기+눈가루 튐 모두 나옴, 변형 없음) |
+| 3 | P5 유리 톡톡 | ep01_p5_tap_glass_v1.png | - | Close-up from inside, camera locked. The bird leans in and taps its beak on the frosted glass three times, tap tap tap, each tap clearing a tiny spot in the frost; it tilts its head and peeks in with one green eye. Her hand in the foreground twitches. | 완료 (2026-12-21, 부리로 유리 톡톡→서리에 작은 구멍 생김 OK, 손가락 움직임은 경련보다 약간 큼, 손 모양 정상) |
 | 4 | P6 창 열기 → P7 | ep01_p6_open_window_v1.png | ep01_s1d_window_bird_v1.png | Medium shot, camera locked then slow push-in. She hesitates, then unlatches and pushes the window open. Cold wind and snow swirl in and lift her hair. The bird hops through the gap onto the inner sill, fluffs its feathers and tilts its head up at her; she leans on the sill, chin on hand, and a very small soft smile appears. | 대기 |
 | 5 | P1→P2 하늘에서 외벽으로 | ep01_s1a_sky_bird_v1.png | ep01_p2_wall_flight_v1.png | Aerial follow shot. The small slim brass clockwork finch glides down through falling snow, flaps twice, banks sharply and flies up along the palace wall past golden windows, its little head turning left and right as it flies. Smooth continuous camera, no cuts. | 대기 |
 | 6 | S2 손 위의 새 | ep01_s2_hands_bird_v1.png | - | Extreme close-up, camera locked. Her bare hands gently cup the warm brass bird; where it touches her fingers, the white frost slowly melts into tiny droplets. The bird tilts its head and fluffs its feathers; amber light glows between its gears. | 대기 |
@@ -44,3 +44,5 @@
 ## 완료 기록
 
 (에이전트가 여기에 날짜별로 한 줄씩 추가)
+
+- 2026-12-21: P3 창턱 착지 완료, P4 고개·콕콕 완료, P5 유리 톡톡 완료 (재생성 없음, 45크레딧 사용, 남은 크레딧 5). 키프레임 3장 Flow에 새로 업로드.
