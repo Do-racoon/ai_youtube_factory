@@ -144,3 +144,10 @@
 - [Tubefilter — inauthentic content 세 가지 범주](https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/)
 - [vidIQ — AI 영상 수익화와 공개 의무](https://vidiq.com/blog/post/youtube-ai-monetization/)
 - [Elser — 캐릭터 시트에서 에피소드까지](https://www.elser.ai/blog/character-sheet-to-anime-episode-ai-consistency-workflow)
+
+## 손과 팔의 비율 (2026-12-28 사용자 지적)
+
+- 손 길이는 턱에서 눈썹까지를 넘지 않는다. 손바닥은 좁게, 손가락은 끝으로 갈수록 가늘게, 손목은 소매 안에서 여유 있게.
+- 어깨 → 팔꿈치 → 손목이 자연스러운 길이로 이어져 보이게 한다. 팔이 잘려 손만 튀어나오는 구도는 피한다.
+- 손을 카메라 바로 앞에 두지 않는다. 얼굴과 비슷한 깊이에 둔다.
+- 영상에서는 손의 크기와 두께가 도중에 변하면 실패로 본다.

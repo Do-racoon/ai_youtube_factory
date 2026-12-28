@@ -11,7 +11,7 @@
 
 네거티브 프롬프트(지원하는 사이트만): `owl face, front-facing bird eyes, extra wings, extra fingers, fused fingers, masculine hands on the woman, face change, hairstyle change, text, watermark, flicker, sudden cut`
 
-> **2026-12-28 변경:** 도입부는 A1~A10으로 새로 짰다. P1~P10은 쓰지 않는다. A1~A10 프롬프트는 `video_queue.md` 01~10번, 이음 방법은 `storyboard.md`를 본다.
+> **2026-12-28 변경:** 도입부는 A1~A11로 새로 짰다. P1~P10은 쓰지 않는다. A1~A11 프롬프트는 `video_queue.md` 01~11번, 이음 방법은 `storyboard.md`를 본다.
 
 ## P1 하늘에서 내려오는 새 → P2
 
