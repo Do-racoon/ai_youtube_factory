@@ -11,7 +11,7 @@
 
 네거티브 프롬프트(지원하는 사이트만): `owl face, front-facing bird eyes, extra wings, extra fingers, fused fingers, masculine hands on the woman, face change, hairstyle change, text, watermark, flicker, sudden cut`
 
-> **2026-12-28 변경:** 도입부 P1, P2, P5, P6, P7은 새 구성으로 바뀌었고 P3은 P2에 합쳤다. 이 컷들의 프롬프트는 아래 내용이 아니라 `video_queue.md`의 01, 02, 05, 06, 07번을 쓴다.
+> **2026-12-28 변경:** 도입부는 A1~A9로 새로 짰다. P1~P10은 쓰지 않는다. A1~A9 프롬프트는 `video_queue.md` 01~09번, 이음 방법은 `storyboard.md`를 본다.
 
 ## P1 하늘에서 내려오는 새 → P2
 
