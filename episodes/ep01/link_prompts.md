@@ -142,7 +142,7 @@ Slow push-in to a close-up. FIRST SECOND: she still does not breathe. Very caref
 - 대사·소리: 그녀의 노래가 시작된다
 
 ```
-FIRST SECOND: hold on her smile. She lowers the bird from her cheek; the camera follows her hands down and pushes in to an extreme close-up from the side. LAST SECOND: small slender fingers begin to stroke the feathers on its back, the last thread of mist fading, amber light glowing through her fingers. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
+FIRST SECOND: hold on her smile. She lowers the bird from her cheek; the camera follows her hands down and pushes in to an extreme close-up from the side. LAST SECOND: slender fingers begin to stroke the feathers on its back, the last thread of mist fading, amber light glowing through her fingers. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
 ```
 
 ## 2-1 도도를 쓰다듬는 손 → 2-2
@@ -214,23 +214,23 @@ First-person view through her eyes, slight breathing sway. Her slender hand ease
 ## 4-1 새를 쫓다 문턱에 발이 걸린다 → 4-2
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 그녀 뒤에서 앞으로 돌아 나옴 · 낮은 높이
-- 시작 프레임: `ep01_r1_dodo_darts_out_v1.png` / 끝 프레임: `ep01_t1_stumble_v1.png`
+- 시작 프레임: `ep01_r1_dodo_darts_out_v2.png` / 끝 프레임: `ep01_t1_stumble_v2.png`
 - 이음: 균형을 잃은 순간이 다음 컷의 첫 화면이 된다
 - 대사·소리: 깃 소리 / 「…어? 안 돼!」 → 구두가 턱에 걸리는 소리, 탁
 
 ```
-FIRST SECOND: from behind her, the bird shoots straight away down the lantern-lit corridor and she lunges after it through the open door, one slender hand reaching, eyes on the bird. The camera glides past her side into the corridor and turns to look at her from low in front. LAST TWO SECONDS: the toe of her boot catches the raised stone door sill; her body pitches forward off balance, arms flung out, hair and coat tails thrown up, eyes wide. At the left beside the door a young man in a leather apron pushes off the wall and lunges toward her with one arm out. Her face stays exactly the same person in every frame: soft oval, short rounded chin, small straight nose, big round level eyes; no warping, no melting, no change of age, features never smear while the head moves; keep head movement small and slow. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve.
+FIRST SECOND: from behind her, the bird shoots straight away down the lantern-lit corridor and she lunges after it through the open door, one slender hand reaching, eyes on the bird. The camera glides past her side into the corridor and turns to look at her from low in front. LAST TWO SECONDS: the toe of her boot catches the raised stone door sill; her body pitches forward off balance, arms flung out, hair and coat tails thrown up, eyes wide. At the left beside the door a young man in a leather apron pushes off the wall and lunges toward her with one arm out. Her face stays exactly the same person in every frame: mature oval face of a 25-year-old woman, defined cheekbones, straight nose, calm level eyes; tall adult body about 7.5 to 8 heads tall, head narrower than the shoulders, long neck, arms and legs, proportions never shrinking or turning childlike; no warping, no melting, no change of age, features never smear while the head moves; keep head movement small and slow. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve.
 ```
 
 ## 4-2 그가 잡아 준다. 눈이 마주친다 → 4-3
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 옆에서 · 반 바퀴 돌며 다가가 멈춤
-- 시작 프레임: `ep01_t1_stumble_v1.png` / 끝 프레임: `ep01_t2_catch_v1.png`
+- 시작 프레임: `ep01_t1_stumble_v2.png` / 끝 프레임: `ep01_t2_catch_v2.png`
 - 이음: 시간이 멈추고, 그녀의 눈으로 들어간다
 - 대사·소리: 휙, 옷자락 소리 → 모든 소리가 끊긴다 → 심장 소리 한 번
 
 ```
-FIRST SECOND at full speed: she falls forward; he reaches her in one step, his arm goes around her back over the velvet coat and swings her upright and back into his arm. The camera makes a slow quarter turn around them and moves closer. LAST THREE SECONDS in extreme slow motion: she leans back in his arm, face turned up, he bends over her, and their eyes meet and lock. Her hair falls and swings, tiny snow-light motes drift in the lantern glow. Her bare hands stay hovering in the air, never touching him, faint cold mist at the fingertips. Nobody speaks. Her face stays exactly the same person in every frame: soft oval, short rounded chin, small straight nose, big round level eyes; no warping, no melting, no change of age, features never smear while the head moves; keep head movement small and slow. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve.
+FIRST SECOND at full speed: she falls forward; he reaches her in one step, his arm goes around her back over the velvet coat and swings her upright and back into his arm. The camera makes a slow quarter turn around them and moves closer. LAST THREE SECONDS in extreme slow motion: she leans back in his arm, face turned up, he bends over her, and their eyes meet and lock. Her hair falls and swings, tiny snow-light motes drift in the lantern glow. Her bare hands stay hovering in the air, never touching him, faint cold mist at the fingertips. Nobody speaks. Her face stays exactly the same person in every frame: mature oval face of a 25-year-old woman, defined cheekbones, straight nose, calm level eyes; tall adult body about 7.5 to 8 heads tall, head narrower than the shoulders, long neck, arms and legs, proportions never shrinking or turning childlike; no warping, no melting, no change of age, features never smear while the head moves; keep head movement small and slow. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve.
 ```
 
 ## 4-3 그녀의 눈에 비친 그 → 4-4
@@ -241,29 +241,29 @@ FIRST SECOND at full speed: she falls forward; he reaches her in one step, his a
 - 대사·소리: 심장 소리, 등불 타는 소리
 
 ```
-First-person view through her eyes, looking up from his arm, extreme slow motion, tiny breathing sway. The young man leans over us and looks straight into the lens, large grey eyes with lantern light in them, startled and worried; he blinks once and forgets to breathe, his hanging hair sways slightly. The lantern glows behind his head. Her face stays exactly the same person in every frame: soft oval, short rounded chin, small straight nose, big round level eyes; no warping, no melting, no change of age, features never smear while the head moves; keep head movement small and slow. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve.
+First-person view through her eyes, looking up from his arm, extreme slow motion, tiny breathing sway. The young man leans over us and looks straight into the lens, large grey eyes with lantern light in them, startled and worried; he blinks once and forgets to breathe, his hanging hair sways slightly. The lantern glows behind his head. Her face stays exactly the same person in every frame: mature oval face of a 25-year-old woman, defined cheekbones, straight nose, calm level eyes; tall adult body about 7.5 to 8 heads tall, head narrower than the shoulders, long neck, arms and legs, proportions never shrinking or turning childlike; no warping, no melting, no change of age, features never smear while the head moves; keep head movement small and slow. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve.
 ```
 
 ## 4-4 그의 눈에 비친 그녀 → 4-5
 
 - 방법: **시선으로 잇기** · 5초 · 1인칭 · 엘리안 · 내려다봄, 아주 느린 푸시인
-- 시작 프레임: `ep01_t4_pov_him_seraphine_v1.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_t4_pov_him_seraphine_v2.png` / 끝 프레임: 없음
 - 이음: 그녀가 정신을 차리고 몸을 세우며 새를 찾는다
 - 대사·소리: (엘리안 V.O.) …와. → 삐로로~!
 
 ```
-First-person view through his eyes, looking down at her in his arm, extreme slow motion, very slow push-in. She looks straight up at us, big round eyes, cool composure gone for one second; she blinks once, slowly. Hair drifts, mist curls from her small hand which touches nothing. LAST SECOND: a bird sings above; time snaps back, only her eyes flick up toward the sound and her lips close, composure returning. Her face stays exactly the same person in every frame: soft oval, short rounded chin, small straight nose, big round level eyes; no warping, no melting, no change of age, features never smear while the head moves; keep head movement small and slow. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve.
+First-person view through his eyes, looking down at her in his arm, extreme slow motion, very slow push-in. She looks straight up at us, eyes, cool composure gone for one second; she blinks once, slowly. Hair drifts, mist curls from her small hand which touches nothing. LAST SECOND: a bird sings above; time snaps back, only her eyes flick up toward the sound and her lips close, composure returning. Her face stays exactly the same person in every frame: mature oval face of a 25-year-old woman, defined cheekbones, straight nose, calm level eyes; tall adult body about 7.5 to 8 heads tall, head narrower than the shoulders, long neck, arms and legs, proportions never shrinking or turning childlike; no warping, no melting, no change of age, features never smear while the head moves; keep head movement small and slow. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve.
 ```
 
 ## 4-5 그의 손에 닿기 직전, 낚아챈다 → 4-6
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 엘리안 어깨 너머 · 거의 고정
-- 시작 프레임: `ep01_r7_midair_snatch_v1.png` / 끝 프레임: `ep01_r8_hold_proof_v1.png`
+- 시작 프레임: `ep01_r7_midair_snatch_v2.png` / 끝 프레임: `ep01_r8_hold_proof_v2.png`
 - 이음: 새를 품에 안고 눈을 들어 그를 본다
 - 대사·소리: 탁! → 숨소리
 
 ```
-Over his left-foreground shoulder, camera nearly locked. The bird was gliding down to his big open palm; she has caught it in mid-air with both slim hands. It stretches its neck and beak toward his palm, wings half open, straining once. She closes both hands gently around its body and draws it back to her chest, faint cold mist at her fingertips; the swing of her hair and coat settles. His empty hand stays hanging in the air. LAST SECOND: she lifts her chin and her big round eyes from the bird to his face, pretending to be proud, afraid of losing it. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve.
+Over his left-foreground shoulder, camera nearly locked. The bird was gliding down to his big open palm; she has caught it in mid-air with both slim adult hands. It stretches its neck and beak toward his palm, wings half open, straining once. She closes both hands gently around its body and draws it back to her chest, faint cold mist at her fingertips; the swing of her hair and coat settles. His empty hand stays hanging in the air. LAST SECOND: she lifts her chin and her eyes from the bird to his face, pretending to be proud, afraid of losing it. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve.
 ```
 
 ## 4-6 머리 긁적이며 싱긋 → 4-7
@@ -280,12 +280,12 @@ Medium close-up over her shoulder, camera locked. FIRST SECOND: he blinks at her
 ## 4-7 증거 있어요? → 4-8
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 엘리안 어깨 너머
-- 시작 프레임: `ep01_r8_hold_proof_v1.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_r8_hold_proof_v2.png` / 끝 프레임: 없음
 - 이음: 아래로 내려간 눈을 따라 그녀의 시점으로
 - 대사·소리: 이 새가 당신 거라는 증거가 있어요?
 
 ```
-Over his shoulder, slow push-in. She hugs the bird tighter, eyes locked on his, chin slightly up, soft round eyes, never glaring, and speaks one short proud sentence. The bird looks up at her face. LAST SECOND: she feels something warm, and her eyes slide down to the bird in her hands. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
+Over his shoulder, slow push-in. She hugs the bird tighter, eyes locked on his, chin slightly up, calm level eyes, never glaring, and speaks one short proud sentence. The bird looks up at her face. LAST SECOND: she feels something warm, and her eyes slide down to the bird in her hands. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
 ```
 
 ## 4-8 품 속 도도, 사라지는 한기 → 4-9
@@ -324,7 +324,7 @@ First-person extreme close-up. Her slender fingertip spreads one brass wing open
 ## 4-11 내밀었다가 도로 품으로 → 4-12
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 투샷 → 클로즈업
-- 시작 프레임: `ep01_n9_offer_v4.png` / 끝 프레임: `ep01_q1_tear_v2.png`
+- 시작 프레임: `ep01_n9_offer_v4.png` / 끝 프레임: `ep01_q1_tear_v3.png`
 - 이음: 내민 손이 도로 가슴으로, 카메라는 얼굴로
 - 대사·소리: 음악이 한 음으로 줄어든다
 
@@ -335,7 +335,7 @@ FIRST SECOND: two-shot, she holds the bird out on her palm without looking at hi
 ## 4-12 맺히는 눈물에서 그의 눈으로 → 4-13
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 클로즈업
-- 시작 프레임: `ep01_q1_tear_v2.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_q1_tear_v3.png` / 끝 프레임: 없음
 - 이음: 젖은 눈과 마주친 그의 얼굴로
 - 대사·소리: (V.O.) 얘만, 얼지 않았는데
 
@@ -357,7 +357,7 @@ Medium close-up over her shoulder. FIRST SECOND: he meets her wet eyes and his e
 ## 4-14 손이 닿고, 소스라쳐 뗀다 → 4-15
 
 - 방법: **이어 찍기** · 5초 · 익스트림 클로즈업 → 투샷
-- 시작 프레임: `ep01_q3_hands_touch_v2.png` / 끝 프레임: `ep01_q4_she_fears_v2.png`
+- 시작 프레임: `ep01_q3_hands_touch_v2.png` / 끝 프레임: `ep01_q4_she_fears_v3.png`
 - 이음: 정지한 순간 → 확 물러나는 카메라
 - 대사·소리: 소리가 멎었다가 숨소리로 돌아온다
 
@@ -368,7 +368,7 @@ FIRST SECOND: extreme close-up, his large rough hands close gently around her sm
 ## 4-15 얼려 버렸을까 봐 → 4-16
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 투샷
-- 시작 프레임: `ep01_q4_she_fears_v2.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_q4_she_fears_v3.png` / 끝 프레임: 없음
 - 이음: 올라가는 손을 다음 컷이 받는다
 - 대사·소리: 미안, 나… 손이, 얼—
 
