@@ -137,7 +137,7 @@ Slow push-in to a close-up. FIRST SECOND: she still does not breathe. Very caref
 ## P11 첫 미소에서 손으로 → 2-1
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 손으로 내려감
-- 시작 프레임: `ep01_p7c_first_smile_v1.png` / 끝 프레임: `ep01_s2_hands_bird_v4.png`
+- 시작 프레임: `ep01_p7c_first_smile_v1.png` / 끝 프레임: `ep01_s2_hands_bird_v5.png`
 - 이음: 손을 따라 카메라가 내려간다
 - 대사·소리: 그녀의 노래가 시작된다
 
@@ -148,7 +148,7 @@ FIRST SECOND: hold on her smile. She lowers the bird from her cheek; the camera 
 ## 2-1 도도를 쓰다듬는 손 → 2-2
 
 - 방법: **동작으로 잇기** · 5초 · 3인칭 · 익스트림 클로즈업
-- 시작 프레임: `ep01_s2_hands_bird_v4.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_s2_hands_bird_v5.png` / 끝 프레임: 없음
 - 이음: 주머니로 내려가는 손에서 끊고, 손난로를 든 손으로 받는다
 - 대사·소리: 노래 계속
 
@@ -159,7 +159,7 @@ Extreme close-up from the side, camera locked. Slender female fingers stroke the
 ## 2-2 손난로와 같은 각인 → 2-3
 
 - 방법: **소리로 잇기** · 5초 · 익스트림 클로즈업 · 초점 이동
-- 시작 프레임: `ep01_s2_et_insert_v2.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_s2_et_insert_v3.png` / 끝 프레임: 없음
 - 이음: 노크 소리에 손과 새가 동시에 움찔한다
 - 대사·소리: (시녀) 똑똑
 
@@ -192,7 +192,7 @@ Wide shot from behind her, camera locked. She stands frozen, back to us, staring
 ## 3-2 매무새 정돈 → 3-3
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 미디엄 클로즈업
-- 시작 프레임: `ep01_n2_tidy_v3.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_n2_tidy_v4.png` / 끝 프레임: 없음
 - 이음: 문고리를 보는 눈 → 문고리를 잡는 손
 - 대사·소리: 혹시 여기 새 한 마리 안 왔나요?
 
@@ -269,7 +269,7 @@ Over his shoulder, slow push-in. She hugs the bird tighter, eyes locked on his, 
 ## 4-6 품 속 도도, 사라지는 한기 → 4-7
 
 - 방법: **시선으로 잇기** · 5초 · 1인칭 · 세라핀
-- 시작 프레임: `ep01_n7_pov_her_dodo_peek_v2.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_n7_pov_her_dodo_peek_v3.png` / 끝 프레임: 없음
 - 이음: 시선이 앞치마를 타고 그의 얼굴로 올라간다
 - 대사·소리: 제 동생 같은 거거든요. …도도야.
 
@@ -291,7 +291,7 @@ Medium shot, camera locked. He remembers something, eyebrows jump, a bright open
 ## 4-8 날개깃의 이름 → 4-9
 
 - 방법: **동작으로 잇기** · 5초 · 1인칭 · 세라핀
-- 시작 프레임: `ep01_n8_pov_wing_name_v1.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_n8_pov_wing_name_v2.png` / 끝 프레임: 없음
 - 이음: 내려가는 손이 다음 컷의 내미는 손이 된다
 - 대사·소리: (V.O.) …그의 이름이었다
 
@@ -401,7 +401,7 @@ Close-up. She laughs without a sound and presses her forehead to the bird. LAST 
 ## 5-3 얼어붙은 침대 → 5-4
 
 - 방법: **동작으로 잇기** · 5초 · 3인칭 · 하이 와이드
-- 시작 프레임: `ep01_q9_frozen_bed_v1.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_q9_frozen_bed_v2.png` / 끝 프레임: 없음
 - 이음: 주황빛 쪽을 본다 → 난로
 - 대사·소리: 바사삭, 숨
 
@@ -412,7 +412,7 @@ High wide shot, slow descending crane out of darkness. She falls back onto the f
 ## 5-4 난로 곁, 그리고 밤하늘 → 5-5
 
 - 방법: **이어 찍기** · 5초 · 3인칭 → 창밖 공중
-- 시작 프레임: `ep01_q10_by_the_stove_v1.png` / 끝 프레임: `ep01_s5_sky_end_v1.png`
+- 시작 프레임: `ep01_q10_by_the_stove_v2.png` / 끝 프레임: `ep01_s5_sky_end_v1.png`
 - 이음: 창밖으로 빠져나가 첫 장면의 하늘로 돌아온다
 - 대사·소리: 넌 따뜻한 데서 자. → 시계탑 종
 
