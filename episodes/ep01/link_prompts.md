@@ -192,7 +192,7 @@ Wide shot from behind her, camera locked. She stands frozen, back to us, staring
 ## 3-2 매무새 정돈 → 3-3
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 미디엄 클로즈업
-- 시작 프레임: `ep01_n2_tidy_v4.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_n2_tidy_v5.png` / 끝 프레임: 없음
 - 이음: 문고리를 보는 눈 → 문고리를 잡는 손
 - 대사·소리: 혹시 여기 새 한 마리 안 왔나요?
 
@@ -200,51 +200,84 @@ Wide shot from behind her, camera locked. She stands frozen, back to us, staring
 Medium close-up, camera locked. FIRST SECOND: her hand arrives at her hair and tucks it behind her ear. Eyes darting to the door on the right, she pulls her collar straight and presses her lips together. The bird stays on the same shoulder, puzzled. Her mouth stays closed. LAST SECOND: she fixes her eyes on the door handle, breathes in and steps toward the right edge of the frame. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
 ```
 
-## 3-3 문틈의 그 → 4-1
+## 3-3 문틈으로는 그림자만 → 4-1
 
 - 방법: **시선으로 잇기** · 5초 · 1인칭 · 세라핀
-- 시작 프레임: `ep01_n2b_pov_door_gap_v1.png` / 끝 프레임: 없음
-- 이음: 그의 눈에서 멈추고, 뒤에서 본 그녀로 바뀐다
+- 시작 프레임: `ep01_n2d_pov_door_gap_empty_v1.png` / 끝 프레임: 없음
+- 이음: 얼굴을 못 본 채, 뒤에서 본 그녀로 바뀐다
 - 대사·소리: 사사사 하는 깃 소리 시작
 
 ```
-First-person view through her eyes, slight breathing sway. Her slender hand turns the handle and opens the heavy door a few centimetres. Through the gap: lantern light, messy brown hair, one grey eye that finds ours and widens. LAST SECOND: her view holds on his eye; at the lower edge brass feathers rustle. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
+First-person view through her eyes, slight breathing sway. Her slender hand eases the heavy door open a few centimetres. Through the gap: only an empty lantern-lit corridor, the long shadow of a man on the polished floor, a bit of rolled sleeve and a hand with a small lantern at the edge. She cannot see his face. LAST SECOND: her view leans closer to the gap to look; brass feathers rustle at the lower edge, about to spring. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve.
 ```
 
-## 4-1 도도와 함께 문밖으로 (8초) → 4-2
+## 4-1 도도가 문밖으로 날아가 버린다 → 4-2
 
-- 방법: **이어 찍기** · 8초 · 3인칭 → 1인칭 도도
-- 시작 프레임: `ep01_k1_behind_peek_v3.png` / 끝 프레임: `ep01_k2_dodo_looks_back_v3.png`
-- 이음: 그녀의 옆구리를 스쳐 문밖으로 나가 뒤돌아본다
-- 대사·소리: 사사사사—
-
-```
-One continuous 8-second move. FIRST SECOND: behind her at waist height as she peeks through the gap. The bird leaps off her shoulder with a rush of wings; the camera becomes the bird, brushes past her side at the waist, slips through the gap and bursts into the lantern-lit corridor, then whips round to look back. LAST SECOND: from the bird's eyes, she crashes through the door reaching for us, panic on her face; on the right beside the door the young inventor flattens himself against the wall, astonished. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
-```
-
-## 4-2 뒤돌아봄에서 공중 낚아채기로 → 4-3
-
-- 방법: **이어 찍기** · 5초 · 1인칭 도도 → 3인칭
-- 시작 프레임: `ep01_k2_dodo_looks_back_v3.png` / 끝 프레임: `ep01_n6a_midair_snatch_v4.png`
-- 이음: 새의 눈에서 빠져나와 엘리안의 어깨 너머로
-- 대사·소리: 삐로로~ → 탁!
+- 방법: **이어 찍기** · 5초 · 3인칭 · 그녀 뒤, 허리 높이 · 앞으로 미끄러짐
+- 시작 프레임: `ep01_k1_behind_peek_v3.png` / 끝 프레임: `ep01_r1_dodo_darts_out_v1.png`
+- 이음: 문밖으로 나간 새를 따라 카메라도 복도로 나간다
+- 대사·소리: 사사사사— / 「…어? 안 돼!」
 
 ```
-FIRST SECOND: bird's view of the woman running after us. The bird's gaze whips to the young man; it trills happily and flies toward his open hand. The camera slips out of the bird's eyes, swings behind his shoulder on the LEFT. The woman lunges in from the RIGHT. LAST SECOND: she catches the bird in mid-air with both slender hands just before it reaches his big open palm; her eyes are on the bird, cold mist trailing from her fingers. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
+FIRST SECOND: from behind her at waist height as she peeks through the narrow gap. The bird on her shoulder looks at the light, crouches and springs off with three quick wingbeats. It shoots straight through the gap into the corridor, head first, away from us. She flinches, pushes the heavy door wide and lunges after it, one slender hand reaching, hair and coat tails swinging forward. LAST SECOND: warm lantern light floods over her; the bird is already far ahead down the corridor. She never looks at the camera. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve.
 ```
 
-## 4-3 낚아챈 뒤, 그의 반응으로 → 4-4
+## 4-2 새를 쫓아 복도를 달린다 → 4-3
 
-- 방법: **시선으로 잇기** · 5초 · 3인칭 · 엘리안 어깨 너머
-- 시작 프레임: `ep01_n6a_midair_snatch_v4.png` / 끝 프레임: 없음
-- 이음: 그녀가 올려다본 자리에 그의 얼굴이 온다
-- 대사·소리: 숨소리
+- 방법: **시선으로 잇기** · 5초 · 3인칭 · 새 앞에서 뒤로 물러나며 · 낮은 트래킹
+- 시작 프레임: `ep01_r2_she_runs_after_v1.png` / 끝 프레임: 없음
+- 이음: 새가 되돌아 날아가자 그녀의 눈이 새를 따라 옆으로 돈다
+- 대사·소리: 구두 소리, 깃 소리, 가쁜 숨
 
 ```
-Over his shoulder, camera nearly locked. The bird beats its wings twice, straining toward him; she closes both hands around it and draws it to her chest, breathing hard. His empty hand hangs in the air. LAST SECOND: she lifts her eyes from the bird to his face, realising how close he is. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
+Low camera flying backwards down the corridor in front of the bird. The bird glides ahead in the foreground, the woman runs after it, eyes locked on it, hand reaching, long hair and coat streaming behind. Lanterns slide past with parallax. Behind her, half in shadow by the open door, a young man in a leather apron follows her with his eyes; she has not noticed him. LAST SECOND: the bird banks in one smooth wide curve and flies back over her toward the door, singing to its owner; her eyes follow it up and she turns on her heel. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve.
 ```
 
-## 4-4 머리 긁적이며 싱긋 → 4-5
+## 4-3 옆을 본 순간, 눈이 마주친다 → 4-4
+
+- 방법: **이어 찍기** · 5초 · 3인칭 · 옆에서 · 함께 달리다 멈추며 다가감
+- 시작 프레임: `ep01_r3_eyes_meet_wide_v1.png` / 끝 프레임: `ep01_r4_eyes_meet_close_v1.png`
+- 이음: 시간이 느려지고, 그녀의 눈으로 들어간다
+- 대사·소리: 발소리가 뚝 끊긴다 → 심장 소리 한 번
+
+```
+Side view, camera tracking with her as she runs from left to right after the bird. FIRST TWO SECONDS: running past the young man against the wall, she turns her head to the side and their eyes meet. Time slows to extreme slow motion: her step hangs, long silver hair floats, tiny snow-light motes drift in the lantern glow. The camera glides in between them to a close two-shot. LAST TWO SECONDS: their faces close, eyes locked at the same line, her lips slightly parted, his breath held; only hair and light move. Nobody touches, nobody speaks. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve.
+```
+
+## 4-4 그녀의 눈에 비친 그 → 4-5
+
+- 방법: **시선으로 잇기** · 5초 · 1인칭 · 세라핀 · 지나치며 살짝 기운 화면
+- 시작 프레임: `ep01_r5_pov_her_elian_v1.png` / 끝 프레임: 없음
+- 이음: 서로의 눈으로 자리를 바꾼다
+- 대사·소리: 심장 소리, 등불 타는 소리
+
+```
+First-person view through her eyes, drifting slowly past him in slow motion. The young man looks straight into the lens, large grey eyes with lantern light in them, startled wonder; he blinks once and forgets to breathe. Silver strands of her own hair float across the edge of the frame. Background lanterns slide slowly behind him with parallax. LAST SECOND: his eyes follow us as we pass. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve.
+```
+
+## 4-5 그의 눈에 비친 그녀 → 4-6
+
+- 방법: **시선으로 잇기** · 5초 · 1인칭 · 엘리안 · 고정, 아주 느린 푸시인
+- 시작 프레임: `ep01_r6_pov_him_seraphine_v1.png` / 끝 프레임: 없음
+- 이음: 그녀의 눈이 위쪽 새로 튀면 시간이 다시 흐른다
+- 대사·소리: (엘리안 V.O.) …와. → 삐로로~!
+
+```
+First-person view through his eyes, extreme slow motion, very slow push-in. She looks at us over her shoulder while passing, silver hair fanning through the air, big round blue eyes widened, her cool composure gone for one second. She blinks once. No smile, no blush. LAST SECOND: a bird sings above; time snaps back to full speed, her eyes flick up to the bird and her composure returns. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve.
+```
+
+## 4-6 그의 손에 닿기 직전, 낚아챈다 → 4-7
+
+- 방법: **이어 찍기** · 5초 · 3인칭 · 엘리안 어깨 너머 · 거의 고정
+- 시작 프레임: `ep01_r7_midair_snatch_v1.png` / 끝 프레임: `ep01_r8_hold_proof_v1.png`
+- 이음: 새를 품에 안고 눈을 들어 그를 본다
+- 대사·소리: 탁! → 숨소리
+
+```
+Over his left-foreground shoulder, camera nearly locked. The bird was gliding down to his big open palm; she has caught it in mid-air with both slim hands. It stretches its neck and beak toward his palm, wings half open, straining once. She closes both hands gently around its body and draws it back to her chest, faint cold mist at her fingertips; the swing of her hair and coat settles. His empty hand stays hanging in the air. LAST SECOND: she lifts her chin and her big round eyes from the bird to his face, pretending to be proud, afraid of losing it. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve.
+```
+
+## 4-7 머리 긁적이며 싱긋 → 4-8
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 세라핀 어깨 너머
 - 시작 프레임: `ep01_n4_elian_scratch_grin_v2.png` / 끝 프레임: 없음
@@ -255,18 +288,18 @@ Over his shoulder, camera nearly locked. The bird beats its wings twice, straini
 Medium close-up over her shoulder, camera locked. FIRST SECOND: he blinks at her. He scratches the back of his head with a big rough hand, grins apologetically and asks a short question, eyes on hers. LAST SECOND: his eyes drop to the bird in her arms and he opens his palm toward it. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
 ```
 
-## 4-5 증거 있어요? → 4-6
+## 4-8 증거 있어요? → 4-9
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 엘리안 어깨 너머
-- 시작 프레임: `ep01_n6_hold_proof_v4.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_r8_hold_proof_v1.png` / 끝 프레임: 없음
 - 이음: 아래로 내려간 눈을 따라 그녀의 시점으로
 - 대사·소리: 이 새가 당신 거라는 증거가 있어요?
 
 ```
-Over his shoulder, slow push-in. She hugs the bird tighter, eyes locked on his, eyebrows down, chin up, and speaks one short proud sentence. The bird looks up at her face. LAST SECOND: she feels something warm, and her eyes slide down to the bird in her hands. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
+Over his shoulder, slow push-in. She hugs the bird tighter, eyes locked on his, chin slightly up, soft round eyes, never glaring, and speaks one short proud sentence. The bird looks up at her face. LAST SECOND: she feels something warm, and her eyes slide down to the bird in her hands. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
 ```
 
-## 4-6 품 속 도도, 사라지는 한기 → 4-7
+## 4-9 품 속 도도, 사라지는 한기 → 4-10
 
 - 방법: **시선으로 잇기** · 5초 · 1인칭 · 세라핀
 - 시작 프레임: `ep01_n7_pov_her_dodo_peek_v3.png` / 끝 프레임: 없음
@@ -277,7 +310,7 @@ Over his shoulder, slow push-in. She hugs the bird tighter, eyes locked on his, 
 First-person view looking down at her own slender hands holding the bird against her embroidered coat. The mist around her fingers thins where they touch it. A man's voice says a name; the bird's head pops up at the sound. LAST SECOND: the bird turns toward the voice and our view tilts up along his boots and apron. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
 ```
 
-## 4-7 밝은 인사 → 4-8
+## 4-10 밝은 인사 → 4-11
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 미디엄
 - 시작 프레임: `ep01_n8b_elian_greet_v2.png` / 끝 프레임: 없음
@@ -288,7 +321,7 @@ First-person view looking down at her own slender hands holding the bird against
 Medium shot, camera locked. He remembers something, eyebrows jump, a bright open smile; hand on his chest he gives a clumsy bow and introduces himself, eyes on the woman off-screen right. LAST SECOND: he points two fingers at the bird's wing. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
 ```
 
-## 4-8 날개깃의 이름 → 4-9
+## 4-11 날개깃의 이름 → 4-12
 
 - 방법: **동작으로 잇기** · 5초 · 1인칭 · 세라핀
 - 시작 프레임: `ep01_n8_pov_wing_name_v2.png` / 끝 프레임: 없음
@@ -299,7 +332,7 @@ Medium shot, camera locked. He remembers something, eyebrows jump, a bright open
 First-person extreme close-up. Her slender fingertip spreads one brass wing open; candle-coloured light slides along the feathers and stops on the engraving. The bird holds still. LAST SECOND: her fingers slowly let the wing fold shut, and her hands sink. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
 ```
 
-## 4-9 내밀었다가 도로 품으로 → 4-10
+## 4-12 내밀었다가 도로 품으로 → 4-13
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 투샷 → 클로즈업
 - 시작 프레임: `ep01_n9_offer_v4.png` / 끝 프레임: `ep01_q1_tear_v1.png`
@@ -310,7 +343,7 @@ First-person extreme close-up. Her slender fingertip spreads one brass wing open
 FIRST SECOND: two-shot, she holds the bird out on her palm without looking at him. The bird keeps its back to him and looks only at her. Her arm trembles; the camera pushes in past his shoulder as she pulls the bird back to her chest with both hands. LAST SECOND: close-up, she looks down at the bird, lips pressed tight, a tear welling on her lower lid but not falling. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
 ```
 
-## 4-10 맺히는 눈물에서 그의 눈으로 → 4-11
+## 4-13 맺히는 눈물에서 그의 눈으로 → 4-14
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 클로즈업
 - 시작 프레임: `ep01_q1_tear_v1.png` / 끝 프레임: 없음
@@ -321,7 +354,7 @@ FIRST SECOND: two-shot, she holds the bird out on her palm without looking at hi
 Close-up, almost still. She blinks once; the tear trembles and catches the lantern light. The bird nudges her finger. LAST SECOND: she notices his shadow move and lifts her wet eyes toward him. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
 ```
 
-## 4-11 당황해서 맡김 → 4-12
+## 4-14 당황해서 맡김 → 4-15
 
 - 방법: **동작으로 잇기** · 5초 · 3인칭 · 세라핀 어깨 너머
 - 시작 프레임: `ep01_q2_elian_panics_v1.png` / 끝 프레임: 없음
@@ -332,7 +365,7 @@ Close-up, almost still. She blinks once; the tear trembles and catches the lante
 Medium close-up over her shoulder. FIRST SECOND: he meets her wet eyes and his eyebrows shoot up. He waves both big hands no-no, words tumbling out. LAST SECOND: he leans in and reaches both hands forward and down toward the bird in her hands. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
 ```
 
-## 4-12 손이 닿고, 소스라쳐 뗀다 → 4-13
+## 4-15 손이 닿고, 소스라쳐 뗀다 → 4-16
 
 - 방법: **이어 찍기** · 5초 · 익스트림 클로즈업 → 투샷
 - 시작 프레임: `ep01_q3_hands_touch_v1.png` / 끝 프레임: `ep01_q4_she_fears_v1.png`
@@ -343,7 +376,7 @@ Medium close-up over her shoulder. FIRST SECOND: he meets her wet eyes and his e
 FIRST SECOND: extreme close-up, his large rough hands close gently around her small white hands and push the bird softly toward her. Everything slows down. Pale mist curls up around his knuckles. Her fingers twitch. Then she jerks away and the camera pulls back fast. LAST SECOND: two-shot, she clutches the bird to her chest, mist bursting from her fingers, staring in horror at his still-open hand; he looks at her face, calm and puzzled. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
 ```
 
-## 4-13 얼려 버렸을까 봐 → 4-14
+## 4-16 얼려 버렸을까 봐 → 4-17
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 투샷
 - 시작 프레임: `ep01_q4_she_fears_v1.png` / 끝 프레임: 없음
@@ -354,7 +387,7 @@ FIRST SECOND: extreme close-up, his large rough hands close gently around her sm
 Two-shot, camera locked. Her eyes stay on his hand, lips trembling on an unfinished apology. LAST SECOND: he follows her gaze down to his own hand and begins to lift it. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
 ```
 
-## 4-14 멀쩡한 손 → 4-15
+## 4-17 멀쩡한 손 → 4-18
 
 - 방법: **소리로 잇기** · 5초 · 3인칭 · 세라핀 어깨 너머
 - 시작 프레임: `ep01_q5_elian_fine_v1.png` / 끝 프레임: 없음
@@ -365,7 +398,7 @@ Two-shot, camera locked. Her eyes stay on his hand, lips trembling on an unfinis
 Medium close-up over her shoulder. FIRST SECOND: his hand comes up into frame. He turns it over, wiggles all five fingers, a last wisp of mist drifts off; he looks up at her with an easy lopsided smile and says something short. LAST SECOND: a roar from below; his smile freezes and his eyes snap toward the stairs on the left. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake.
 ```
 
-## 4-15 큰일 났다, 그리고 텅 빈 복도 → 5-1
+## 4-18 큰일 났다, 그리고 텅 빈 복도 → 5-1
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 와이드로 물러남
 - 시작 프레임: `ep01_q6_uh_oh_v2.png` / 끝 프레임: `ep01_q7_left_alone_v2.png`
