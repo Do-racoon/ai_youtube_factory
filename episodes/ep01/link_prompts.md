@@ -258,7 +258,7 @@ First-person view through his eyes, looking down at her in his arm, extreme slow
 ## 4-5 그의 손에 닿기 직전, 낚아챈다 → 4-6
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 엘리안 어깨 너머 · 거의 고정
-- 시작 프레임: `ep01_r7_midair_snatch_v2.png` / 끝 프레임: `ep01_r8_hold_proof_v2.png`
+- 시작 프레임: `ep01_r7_midair_snatch_v2.png` / 끝 프레임: `ep01_r8_hold_proof_v3.png`
 - 이음: 새를 품에 안고 눈을 들어 그를 본다
 - 대사·소리: 탁! → 숨소리
 
@@ -280,7 +280,7 @@ Medium close-up over her shoulder, camera locked. FIRST SECOND: he blinks at her
 ## 4-7 증거 있어요? → 4-8
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 엘리안 어깨 너머
-- 시작 프레임: `ep01_r8_hold_proof_v2.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_r8_hold_proof_v3.png` / 끝 프레임: 없음
 - 이음: 아래로 내려간 눈을 따라 그녀의 시점으로
 - 대사·소리: 이 새가 당신 거라는 증거가 있어요?
 
