@@ -193,33 +193,33 @@ Wide shot from behind her, camera locked. She stands frozen, back to us, staring
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 미디엄 클로즈업
 - 시작 프레임: `ep01_n2_tidy_v7.png` / 끝 프레임: 없음
-- 이음: 문고리를 보는 눈 → 문고리를 잡는 손
+- 이음: 문고리를 보는 눈 → 문 반대편, 그의 눈
 - 대사·소리: 혹시 여기 새 한 마리 안 왔나요?
 
 ```
 Medium close-up, camera locked. FIRST SECOND: her hand arrives at her hair and tucks it behind her ear. Eyes darting to the door on the right, she pulls her collar straight and presses her lips together. The bird stays on the same shoulder, puzzled. Her mouth stays closed. LAST SECOND: she fixes her eyes on the door handle, breathes in and steps toward the right edge of the frame. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake. The only door in the scene is the single tall rectangular walnut door with a gold frame and raised stone sill shown in the frames; no other door, no arched door, no double doors, no stairs; the architecture never changes.
 ```
 
-## 3-3 문틈으로는 그림자만 → 4-1
+## 3-3 문틈의 눈, 그리고 그녀 → 4-1
 
-- 방법: **시선으로 잇기** · 5초 · 1인칭 · 세라핀
-- 시작 프레임: `ep01_n2d_pov_door_gap_empty_v2.png` / 끝 프레임: 없음
-- 이음: 얼굴을 못 본 채, 뒤에서 본 그녀로 바뀐다
-- 대사·소리: 사사사 하는 깃 소리 시작
+- 방법: **시선으로 잇기** · 5초 · 1인칭 · 엘리안 · 문 앞
+- 시작 프레임: `ep01_n2e_pov_him_eye_gap_v1.png` / 끝 프레임: `ep01_n2f_pov_him_she_appears_v1.png`
+- 이음: 그녀를 좇는 그의 눈에서, 넋을 놓고 선 그의 모습으로
+- 대사·소리: 날갯짓 소리 → 문이 열리는 소리 → 소리가 멀어진다
 
 ```
-First-person view through her eyes, slight breathing sway. Her slender hand eases the heavy door open a few centimetres. Through the gap: only an empty lantern-lit corridor, the long shadow of a man on the polished floor, a bit of rolled sleeve and a hand with a small lantern at the edge. She cannot see his face. LAST SECOND: her view leans closer to the gap to look; brass feathers rustle at the lower edge, then the bird springs up and darts through the gap into the light, head first, away from us. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve. The only door in the scene is the single tall rectangular walnut door with a gold frame and raised stone sill shown in the frames; no other door, no arched door, no double doors, no stairs; the architecture never changes.
+First-person view through the young man's eyes in the corridor, slight breathing sway. FIRST SECOND: very close to the walnut door, open a hand's width; in the dark gap only one of her eyes looks up at us, wary; she blinks once. SECOND TWO: brass feathers rustle, the bird springs from her shoulder and shoots through the gap, head first, past the lens at the upper right; our view flinches back one step so the whole gold-framed door comes into view. LAST TWO SECONDS, slowing down: the door swings inward and she steps out into the lantern light after the bird, hair and coat lifted, her eyes on the bird, never on us. Our view forgets the bird and stays on her. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve. The only door in the scene is the single tall rectangular walnut door with a gold frame and raised stone sill shown in the frames; no other door, no arched door, no double doors, no stairs; the architecture never changes.
 ```
 
-## 4-1 새를 쫓다 문턱에 발이 걸린다 → 4-2
+## 4-1 멍하니 보다가, 그녀가 넘어진다 → 4-2
 
-- 방법: **이어 찍기** · 5초 · 3인칭 · 그녀 뒤에서 앞으로 돌아 나옴 · 낮은 높이
-- 시작 프레임: `ep01_r1_dodo_darts_out_v3.png` / 끝 프레임: `ep01_t1_stumble_v3.png`
+- 방법: **이어 찍기** · 5초 · 3인칭 · 복도 · 낮은 높이, 거의 고정
+- 시작 프레임: `ep01_t0_he_stares_v1.png` / 끝 프레임: `ep01_t1_stumble_v3.png`
 - 이음: 균형을 잃은 순간이 다음 컷의 첫 화면이 된다
-- 대사·소리: 깃 소리 / 「…어? 안 돼!」 → 구두가 턱에 걸리는 소리, 탁
+- 대사·소리: 「…어? 안 돼!」 → 구두가 턱에 걸리는 소리, 탁
 
 ```
-FIRST SECOND: from inside the room behind her, the bird shoots straight away through the open doorway and down the lantern-lit corridor, and she runs after it, one slender hand reaching, eyes on the bird. The single walnut door stands open INWARD on the right and does not move. The camera glides past her through the doorway into the corridor and turns to look back at her, the gold door frame now on the LEFT. LAST TWO SECONDS: the toe of her boot catches the raised stone sill; her body pitches forward off balance, arms out, hair and coat tails thrown up. Under the wall lantern beside the doorway a young man in a leather apron, who was waiting there, lunges toward her with one arm out. Her face stays exactly the same person in every frame: mature oval face of a 25-year-old woman, slim V-line jaw, small nose, short philtrum, calm soft eyes, tiny beauty mark under her right eye; tall adult body about 7.5 to 8 heads tall, head narrower than the shoulders, long neck, arms and legs, proportions never shrinking or turning childlike; no warping, no melting, no change of age, features never smear while the head moves; keep head movement small and slow. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve. The only door in the scene is the single tall rectangular walnut door with a gold frame and raised stone sill shown in the frames; no other door, no arched door, no double doors, no stairs; the architecture never changes.
+Third person, corridor, camera low and nearly locked, the gold door frame on the LEFT. FIRST TWO SECONDS, slightly slowed: she runs out after the bird without noticing him; he stands beside the wall lantern, lantern lowered, staring at her dazed, only his eyes follow her. THEN at full speed: the toe of her boot catches the raised stone sill; her body pitches forward, arms out, hair and coat tails thrown up. The sound wakes him; he drops his daze and lunges toward her with one arm out. Her face stays exactly the same person in every frame: mature oval face of a 25-year-old woman, slim V-line jaw, small nose, short philtrum, calm soft eyes, tiny beauty mark under her right eye; tall adult body about 7.5 to 8 heads tall, head narrower than the shoulders, long neck, arms and legs, proportions never shrinking or turning childlike; no warping, no melting, no change of age, features never smear while the head moves; keep head movement small and slow. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Every person is an adult. Only one bird, small slim brass clockwork finch, sparrow-sized; its head, neck and body always line up with its flight direction. Semi-realistic 2.5D anime-influenced style. No text, no camera shake, no cross-dissolve. The only door in the scene is the single tall rectangular walnut door with a gold frame and raised stone sill shown in the frames; no other door, no arched door, no double doors, no stairs; the architecture never changes.
 ```
 
 ## 4-2 그가 잡아 준다. 눈이 마주친다 → 4-3
@@ -291,7 +291,7 @@ Over his shoulder, very slow push-in. She hugs the bird tighter and glares strai
 ## 4-8 품 속 도도, 사라지는 한기 → 4-9
 
 - 방법: **시선으로 잇기** · 5초 · 1인칭 · 세라핀
-- 시작 프레임: `ep01_n7_pov_her_dodo_peek_v3.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_n7_pov_her_dodo_peek_v4.png` / 끝 프레임: 없음
 - 이음: 시선이 앞치마를 타고 그의 얼굴로 올라간다
 - 대사·소리: 제 동생 같은 거거든요. …도도야.
 
@@ -302,7 +302,7 @@ First-person view looking down at her own two hands cupped together like a small
 ## 4-9 어색한 인사 → 4-10
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 미디엄
-- 시작 프레임: `ep01_n8b_elian_greet_v3.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_n8b_elian_greet_v4.png` / 끝 프레임: 없음
 - 이음: 그가 가리킨 날개로
 - 대사·소리: 날개깃에 이름이 있어요. 엘리안 트루프!
 
@@ -313,7 +313,7 @@ Medium shot over her shoulder, camera locked. An awkward, endearing greeting. FI
 ## 4-10 날개깃의 이름 → 4-11
 
 - 방법: **동작으로 잇기** · 5초 · 1인칭 · 세라핀
-- 시작 프레임: `ep01_n8_pov_wing_name_v2.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_n8_pov_wing_name_v3.png` / 끝 프레임: 없음
 - 이음: 내려가는 손이 다음 컷의 내미는 손이 된다
 - 대사·소리: (V.O.) …그의 이름이었다
 
@@ -346,7 +346,7 @@ Close-up, almost still. She blinks once; the tear trembles and catches the lante
 ## 4-13 당황해서 맡김 → 4-14
 
 - 방법: **동작으로 잇기** · 5초 · 3인칭 · 세라핀 어깨 너머
-- 시작 프레임: `ep01_q2_elian_panics_v2.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_q2_elian_panics_v3.png` / 끝 프레임: 없음
 - 이음: 앞으로 뻗은 두 손이 확대 컷으로 이어진다
 - 대사·소리: 빌려 드릴게요! 맡아 주세요, 네?
 
@@ -434,7 +434,7 @@ High wide shot, slow descending crane out of darkness. She falls back onto the f
 ## 5-4 난로 곁, 그리고 밤하늘 → 5-5
 
 - 방법: **이어 찍기** · 5초 · 3인칭 → 창밖 공중
-- 시작 프레임: `ep01_q10_by_the_stove_v2.png` / 끝 프레임: `ep01_s5_sky_end_v1.png`
+- 시작 프레임: `ep01_q10_by_the_stove_v3.png` / 끝 프레임: `ep01_s5_sky_end_v1.png`
 - 이음: 창밖으로 빠져나가 첫 장면의 하늘로 돌아온다
 - 대사·소리: 넌 따뜻한 데서 자. → 시계탑 종
 
