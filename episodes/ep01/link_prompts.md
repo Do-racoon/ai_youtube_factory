@@ -225,7 +225,7 @@ FIRST SECOND: from behind her, the bird shoots straight away down the lantern-li
 ## 4-2 그가 잡아 준다. 눈이 마주친다 → 4-3
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 옆에서 · 반 바퀴 돌며 다가가 멈춤
-- 시작 프레임: `ep01_t1_stumble_v2.png` / 끝 프레임: `ep01_t2_catch_v2.png`
+- 시작 프레임: `ep01_t1_stumble_v2.png` / 끝 프레임: `ep01_t2_catch_v3.png`
 - 이음: 시간이 멈추고, 그녀의 눈으로 들어간다
 - 대사·소리: 휙, 옷자락 소리 → 모든 소리가 끊긴다 → 심장 소리 한 번
 
@@ -247,7 +247,7 @@ First-person view through her eyes, looking up from his arm, extreme slow motion
 ## 4-4 그의 눈에 비친 그녀 → 4-5
 
 - 방법: **시선으로 잇기** · 5초 · 1인칭 · 엘리안 · 내려다봄, 아주 느린 푸시인
-- 시작 프레임: `ep01_t4_pov_him_seraphine_v2.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_t4_pov_him_seraphine_v3.png` / 끝 프레임: 없음
 - 이음: 그녀가 정신을 차리고 몸을 세우며 새를 찾는다
 - 대사·소리: (엘리안 V.O.) …와. → 삐로로~!
 
@@ -324,7 +324,7 @@ First-person extreme close-up. Her slender fingertip spreads one brass wing open
 ## 4-11 내밀었다가 도로 품으로 → 4-12
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 투샷 → 클로즈업
-- 시작 프레임: `ep01_n9_offer_v4.png` / 끝 프레임: `ep01_q1_tear_v3.png`
+- 시작 프레임: `ep01_n9_offer_v4.png` / 끝 프레임: `ep01_q1_tear_v4.png`
 - 이음: 내민 손이 도로 가슴으로, 카메라는 얼굴로
 - 대사·소리: 음악이 한 음으로 줄어든다
 
@@ -335,7 +335,7 @@ FIRST SECOND: two-shot, she holds the bird out on her palm without looking at hi
 ## 4-12 맺히는 눈물에서 그의 눈으로 → 4-13
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 클로즈업
-- 시작 프레임: `ep01_q1_tear_v3.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_q1_tear_v4.png` / 끝 프레임: 없음
 - 이음: 젖은 눈과 마주친 그의 얼굴로
 - 대사·소리: (V.O.) 얘만, 얼지 않았는데
 
@@ -357,7 +357,7 @@ Medium close-up over her shoulder. FIRST SECOND: he meets her wet eyes and his e
 ## 4-14 손이 닿고, 소스라쳐 뗀다 → 4-15
 
 - 방법: **이어 찍기** · 5초 · 익스트림 클로즈업 → 투샷
-- 시작 프레임: `ep01_q3_hands_touch_v2.png` / 끝 프레임: `ep01_q4_she_fears_v3.png`
+- 시작 프레임: `ep01_q3_hands_touch_v2.png` / 끝 프레임: `ep01_q4_she_fears_v4.png`
 - 이음: 정지한 순간 → 확 물러나는 카메라
 - 대사·소리: 소리가 멎었다가 숨소리로 돌아온다
 
@@ -368,7 +368,7 @@ FIRST SECOND: extreme close-up, his large rough hands close gently around her sm
 ## 4-15 얼려 버렸을까 봐 → 4-16
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 투샷
-- 시작 프레임: `ep01_q4_she_fears_v3.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_q4_she_fears_v4.png` / 끝 프레임: 없음
 - 이음: 올라가는 손을 다음 컷이 받는다
 - 대사·소리: 미안, 나… 손이, 얼—
 
