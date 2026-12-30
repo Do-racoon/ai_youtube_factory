@@ -296,10 +296,10 @@ Over his shoulder, very slow push-in. She hugs the bird tighter and glares strai
 - 대사·소리: 제 동생 같은 거거든요. …도도야.
 
 ```
-First-person view looking down at her own slender hands holding the bird against her embroidered coat. The mist around her fingers thins where they touch it. A man's voice says a name; the bird's head pops up at the sound. LAST SECOND: the bird turns toward the voice and our view tilts up along his boots and apron. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake. The only door in the scene is the single tall rectangular walnut door with a gold frame and raised stone sill shown in the frames; no other door, no arched door, no double doors, no stairs; the architecture never changes.
+First-person view looking down at her own two hands cupped together like a small nest close to her chest, wrists straight and relaxed, fingers barely moving. The mist around her fingers thins where they touch the warm brass. A man's voice says a name; the bird's head pops up over her fingertips at the sound. LAST SECOND: the bird turns toward the voice and our view tilts up along his boots and apron. Her hands keep the same shape, four fingers and one thumb each. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake. The only door in the scene is the single tall rectangular walnut door with a gold frame and raised stone sill shown in the frames; no other door, no arched door, no double doors, no stairs; the architecture never changes.
 ```
 
-## 4-9 밝은 인사 → 4-10
+## 4-9 어색한 인사 → 4-10
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 미디엄
 - 시작 프레임: `ep01_n8b_elian_greet_v3.png` / 끝 프레임: 없음
@@ -307,7 +307,7 @@ First-person view looking down at her own slender hands holding the bird against
 - 대사·소리: 날개깃에 이름이 있어요. 엘리안 트루프!
 
 ```
-Medium shot, camera locked. He remembers something, eyebrows jump, a bright open smile; hand on his chest he gives a clumsy bow and introduces himself, eyes on the woman off-screen right. LAST SECOND: he points two fingers at the bird's wing. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake. The only door in the scene is the single tall rectangular walnut door with a gold frame and raised stone sill shown in the frames; no other door, no arched door, no double doors, no stairs; the architecture never changes.
+Medium shot over her shoulder, camera locked. An awkward, endearing greeting. FIRST SECOND: he remembers something, straightens too fast, quickly wipes one hand on his apron. He starts a bow, stops halfway unsure, and gives a small clumsy wave at chest height, an embarrassed crooked smile, ears turning red, eyes on her. He says his name. A tiny silent pause; he clears his throat. LAST SECOND: he points a finger shyly at the bird's wing. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake. The only door in the scene is the single tall rectangular walnut door with a gold frame and raised stone sill shown in the frames; no other door, no arched door, no double doors, no stairs; the architecture never changes.
 ```
 
 ## 4-10 날개깃의 이름 → 4-11
@@ -351,7 +351,7 @@ Close-up, almost still. She blinks once; the tear trembles and catches the lante
 - 대사·소리: 빌려 드릴게요! 맡아 주세요, 네?
 
 ```
-Medium close-up over her shoulder. FIRST SECOND: he meets her wet eyes and his eyebrows shoot up. He waves both big hands no-no, words tumbling out. LAST SECOND: he leans in and reaches both hands forward and down toward the bird in her hands. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake. The only door in the scene is the single tall rectangular walnut door with a gold frame and raised stone sill shown in the frames; no other door, no arched door, no double doors, no stairs; the architecture never changes.
+Medium close-up over her shoulder, camera locked. FIRST SECOND: he meets her wet eyes and freezes, breath caught, eyebrows drawing up. His lips open and close once before the words come; he shakes his head a little, a small natural fluster, never exaggerated. LAST TWO SECONDS: he leans in slightly and holds out both open hands, palms up, slowly and gently toward the bird in her hands. Keep faces, hair, hair ornament and outfits exactly the same as in the frames. Semi-realistic 2.5D anime-influenced style. No text, no camera shake. The only door in the scene is the single tall rectangular walnut door with a gold frame and raised stone sill shown in the frames; no other door, no arched door, no double doors, no stairs; the architecture never changes.
 ```
 
 ## 4-14 손이 닿고, 소스라쳐 뗀다 → 4-15
