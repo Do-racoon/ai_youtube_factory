@@ -9,11 +9,11 @@
 | --- | --- | --- | --- | --- | --- |
 | 1 | A1 시작 | a1_guests_arrive_v1 | new_a1_guests_v1 | | 완료 |
 | 1 | A1 끝, A2 시작 | a2_through_crowd_v2 | new_a2_through_crowd_v1 | | 완료 |
-| 1 | A2 끝, A3 시작 | a3_wall_skim_v2 | new_a3_wall_v1 | 날개를 편 한 장으로 통일 | |
-| 1 | A3 끝, A4 시작 | a4_top_window_side_v4 | new_a4_window_side_v1 | 창 안도 벽과 같은 각도 | |
-| 1 | A5 | a5b_beak_tap_v3 | new_a5_beak_tap_v1 | 새가 눈에 덮이지 않게, 부리로 유리를 톡톡 | |
-| 2 | A4 끝, A6 시작 | a5_pov_low_pen_v2 | new_a6_low_pen_v1 | 새의 시점, 옆얼굴 | |
-| 2 | A6 끝 | a6_pov_low_turn_v2 | new_a6_low_turn_v1 | 내려다보되 표독하지 않게 | |
+| 1 | A2 끝, A3 시작 | a3_wall_skim_v2 | new_a3_wall_v1 | 날개를 편 한 장으로 통일 | 완료 |
+| 1 | A3 끝, A4 시작 | a4_top_window_side_v4 | new_a4_window_side_v1 | 창 안도 벽과 같은 각도 | 완료 |
+| 1 | A5 | a5b_beak_tap_v3 | new_a5_beak_tap_v1 | 새가 눈에 덮이지 않게, 부리로 유리를 톡톡 | 완료 |
+| 2 | A4 끝, A6 시작 | a5_pov_low_pen_v2 | new_a6_low_pen_v1 | 새의 시점, 옆얼굴 | 완료 |
+| 2 | A6 끝 | a6_pov_low_turn_v2 | new_a6_low_turn_v1 | 내려다보되 표독하지 않게 | 완료 |
 | 2 | A7 시작 | a6b_open_window_cool_v3 | new_a7_open_window_v1 | 허리 위로 더 가까이 | |
 | 2 | A7 끝, A8 시작 | a7_reach_to_pet_v4 | new_a7_reach_v1 | | |
 | 2 | A8 끝, A9 시작 | a8_hand_drops_v4 | new_a8_hand_drops_v1 | | |
