@@ -40,11 +40,11 @@
 | 6 | 4-11 끝, 4-12 | q1_tear_v5 | new_4_12_tear_v1 | 기준 new_seraphine_tear_v1 | 완료 |
 | 6 | 4-13 | q2_elian_panics_v3 | new_4_13_offer_hands_v1 | 자연스러운 당황 | 완료 |
 | 6 | 4-14 시작 | q3_hands_touch_v3 | new_4_14_touch_v1 | | 완료 |
-| 6 | 4-14 끝, 4-15 | q4_she_fears_v6 | new_4_15_fear_v1 | | |
-| 6 | 4-16 | q5_elian_fine_v2 | new_4_16_hand_v1 | | |
+| 6 | 4-14 끝, 4-15 | q4_she_fears_v6 | new_4_15_fear_v1 | | 완료 |
+| 6 | 4-16 | q5_elian_fine_v2 | new_4_16_hand_v1 | | 완료 |
 | 7 | 4-17 시작 | q6_uh_oh_v3 | new_4_17_start_v1 | | |
 | 7 | 4-17 끝, 5-1 시작 | q7_left_alone_v3 | new_4_17_end_v1 | | |
-| 7 | 5-1 끝, 5-2 | q8_bird_trills_smile_v2 | new_5_1_smile_v1 | | |
+| 7 | 5-1 끝, 5-2 | q8_bird_trills_smile_v2 | new_5_1_smile_v1 | | 완료 |
 | 7 | 5-3 | q9_frozen_bed_v3 | new_5_3_bed_v1 | | |
 | 7 | 5-4 시작 | q10_by_the_stove_v3 | new_5_4_stove_v1 | | |
 | 7 | 5-4 끝, 5-5 | s5_sky_end_v1 | new_5_5_sky_v1 | 불 켜진 창 하나 | |
