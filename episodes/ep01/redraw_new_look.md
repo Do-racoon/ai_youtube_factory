@@ -45,6 +45,15 @@
 | 7 | 4-17 시작 | q6_uh_oh_v3 | new_4_17_start_v1 | | 완료 |
 | 7 | 4-17 끝, 5-1 시작 | q7_left_alone_v3 | new_4_17_end_v1 | | 완료 |
 | 7 | 5-1 끝, 5-2 | q8_bird_trills_smile_v2 | new_5_1_smile_v1 | | 완료 |
-| 7 | 5-3 | q9_frozen_bed_v3 | new_5_3_bed_v1 | | |
-| 7 | 5-4 시작 | q10_by_the_stove_v3 | new_5_4_stove_v1 | | |
-| 7 | 5-4 끝, 5-5 | s5_sky_end_v1 | new_5_5_sky_v1 | 불 켜진 창 하나 | |
+| 7 | 5-3 | q9_frozen_bed_v3 | new_5_3_bed_v1 | | 완료 |
+| 7 | 5-4 시작 | q10_by_the_stove_v3 | new_5_4_stove_v1 | | 완료 |
+| 7 | 5-4 끝, 5-5 | s5_sky_end_v1 | new_5_5_sky_v1 | 불 켜진 창 하나 | 완료 |
+
+## 남은 손질 (2026-12-31 오후)
+
+| 컷 | 파일 | 고칠 점 |
+| --- | --- | --- |
+| A5 | new_a5_beak_tap_v2 | 새가 유리를 옆이 아니라 우리 쪽(방 안쪽)으로 정면에서 두드린다 |
+| 3-1 | new_3_1_knock_v2 | 문을 3-3과 똑같은 금빛 덩굴무늬 문으로 |
+| 3-2 | new_3_2_tidy_v2 | 뒤쪽 문을 3-3과 똑같이 |
+| 5-3 | new_5_3_bed_v2 | 땋은 머리와 진주를 그녀의 오른쪽으로 |
