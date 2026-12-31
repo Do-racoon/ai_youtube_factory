@@ -14,12 +14,12 @@
 | 1 | A5 | a5b_beak_tap_v3 | new_a5_beak_tap_v1 | 새가 눈에 덮이지 않게, 부리로 유리를 톡톡 | 완료 |
 | 2 | A4 끝, A6 시작 | a5_pov_low_pen_v2 | new_a6_low_pen_v1 | 새의 시점, 옆얼굴 | 완료 |
 | 2 | A6 끝 | a6_pov_low_turn_v2 | new_a6_low_turn_v1 | 내려다보되 표독하지 않게 | 완료 |
-| 2 | A7 시작 | a6b_open_window_cool_v3 | new_a7_open_window_v1 | 허리 위로 더 가까이 | |
-| 2 | A7 끝, A8 시작 | a7_reach_to_pet_v4 | new_a7_reach_v1 | | |
-| 2 | A8 끝, A9 시작 | a8_hand_drops_v4 | new_a8_hand_drops_v1 | | |
-| 3 | A9 끝, A10 시작 | a9_hops_on_hand_v2 | new_a9_hops_v1 | 놀란 얼굴 | |
-| 3 | A10 끝, A11 시작 | a10_warm_v3 | new_a10_warm_v1 | | |
-| 3 | A11 끝, P11 시작 | a11_first_smile_v3 | new_a11_smile_v1 | 기준 미소 new_seraphine_smile_v1 | |
+| 2 | A7 시작 | a6b_open_window_cool_v3 | new_a7_open_window_v1 | 허리 위로 더 가까이 | 완료 |
+| 2 | A7 끝, A8 시작 | a7_reach_to_pet_v4 | new_a7_reach_v1 | | 완료 |
+| 2 | A8 끝, A9 시작 | a8_hand_drops_v4 | new_a8_hand_drops_v1 | | 완료 |
+| 3 | A9 끝, A10 시작 | a9_hops_on_hand_v2 | new_a9_hops_v1 | 놀란 얼굴 | 완료 |
+| 3 | A10 끝, A11 시작 | a10_warm_v3 | new_a10_warm_v1 | | 완료 |
+| 3 | A11 끝, P11 시작 | a11_first_smile_v3 | new_a11_smile_v1 | 기준 미소 new_seraphine_smile_v1 | 완료 |
 | 3 | P11 끝, 2-1 | s2_hands_bird_v5 | new_2_1_hands_v1 | 손목 곧게 | |
 | 3 | 2-2 | s2_et_insert_v3 | new_2_2_insert_v1 | | |
 | 3 | 2-3 | s2_lonely_wide_v1 | new_2_3_wide_v1 | 너무 어둡지 않게 | |
