@@ -20,13 +20,13 @@
 | 3 | A9 끝, A10 시작 | a9_hops_on_hand_v2 | new_a9_hops_v1 | 놀란 얼굴 | 완료 |
 | 3 | A10 끝, A11 시작 | a10_warm_v3 | new_a10_warm_v1 | | 완료 |
 | 3 | A11 끝, P11 시작 | a11_first_smile_v3 | new_a11_smile_v1 | 기준 미소 new_seraphine_smile_v1 | 완료 |
-| 3 | P11 끝, 2-1 | s2_hands_bird_v5 | new_2_1_hands_v1 | 손목 곧게 | |
-| 3 | 2-2 | s2_et_insert_v3 | new_2_2_insert_v1 | | |
-| 3 | 2-3 | s2_lonely_wide_v1 | new_2_3_wide_v1 | 너무 어둡지 않게 | |
-| 4 | 3-1 | n1_knock_v4 | new_3_1_knock_v1 | | |
-| 4 | 3-2 | n2_tidy_v7 | new_3_2_tidy_v1 | | |
+| 3 | P11 끝, 2-1 | s2_hands_bird_v5 | new_2_1_hands_v1 | 손목 곧게 | 완료 |
+| 3 | 2-2 | s2_et_insert_v3 | new_2_2_insert_v1 | | 완료 |
+| 3 | 2-3 | s2_lonely_wide_v1 | new_2_3_wide_v1 | 너무 어둡지 않게 | 완료 |
+| 4 | 3-1 | n1_knock_v4 | new_3_1_knock_v1 | | 완료 |
+| 4 | 3-2 | n2_tidy_v7 | new_3_2_tidy_v1 | | 완료 |
 | 4 | 3-3 시작, 끝 | | new_3_3_start_v1, new_3_3_end_v1 | | 완료 |
-| 4 | 4-1 시작 | t0_trip_at_sill_v1 | new_4_1_start_v1 | 4-1 끝과 같은 거리로 가까이, 구두 끝과 문턱이 보이게 | |
+| 4 | 4-1 시작 | t0_trip_at_sill_v1 | new_4_1_start_v1 | 4-1 끝과 같은 거리로 가까이, 구두 끝과 문턱이 보이게 | 완료 |
 | 4 | 4-1 끝, 4-2 | | new_4_1_end_v2, new_4_2_end_v2 | | 완료 |
 | 4 | 4-3 | t3_pov_her_elian_v2 | new_4_3_his_face_v1 | 기준 new_elian_dazed_v1 | |
 | 4 | 4-4 | t4_pov_him_seraphine_v4 | new_4_4_her_face_v1 | 위에서 내려다보고 그녀는 올려다봄 | |
