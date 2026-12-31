@@ -33,17 +33,17 @@
 | 5 | 4-5 시작 | r7_midair_snatch_v4 | new_4_5_start_v1 | 새는 아직 자유롭게 | 완료 |
 | 5 | 4-5 끝, 4-7 | r8_hold_proof_v6 | new_4_7_hold_v1 | 그를 똑바로 노려봄, 도도하되 표독하지 않게 | 완료 |
 | 5 | 4-6 | n4_elian_scratch_grin_v3 | new_4_6_scratch_v1 | | 완료 |
-| 5 | 4-8 | n7_pov_her_dodo_peek_v5 | new_4_8_palm_v1 | 한 손만 | |
+| 5 | 4-8 | n7_pov_her_dodo_peek_v5 | new_4_8_palm_v1 | 한 손만 | 완료 |
 | 5 | 4-9 | n8b_elian_greet_v5 | new_4_9_greet_v1 | 편하고 밝게 | 완료 |
-| 5 | 4-10 | n8_pov_wing_name_v3 | new_4_10_wing_v1 | 4-8과 같은 손 | |
-| 6 | 4-11 시작 | n9_offer_v5 | new_4_11_offer_v1 | | |
+| 5 | 4-10 | n8_pov_wing_name_v3 | new_4_10_wing_v1 | 4-8과 같은 손 | 완료 |
+| 6 | 4-11 시작 | n9_offer_v5 | new_4_11_offer_v1 | | 완료 |
 | 6 | 4-11 끝, 4-12 | q1_tear_v5 | new_4_12_tear_v1 | 기준 new_seraphine_tear_v1 | 완료 |
 | 6 | 4-13 | q2_elian_panics_v3 | new_4_13_offer_hands_v1 | 자연스러운 당황 | 완료 |
 | 6 | 4-14 시작 | q3_hands_touch_v3 | new_4_14_touch_v1 | | 완료 |
 | 6 | 4-14 끝, 4-15 | q4_she_fears_v6 | new_4_15_fear_v1 | | 완료 |
 | 6 | 4-16 | q5_elian_fine_v2 | new_4_16_hand_v1 | | 완료 |
-| 7 | 4-17 시작 | q6_uh_oh_v3 | new_4_17_start_v1 | | |
-| 7 | 4-17 끝, 5-1 시작 | q7_left_alone_v3 | new_4_17_end_v1 | | |
+| 7 | 4-17 시작 | q6_uh_oh_v3 | new_4_17_start_v1 | | 완료 |
+| 7 | 4-17 끝, 5-1 시작 | q7_left_alone_v3 | new_4_17_end_v1 | | 완료 |
 | 7 | 5-1 끝, 5-2 | q8_bird_trills_smile_v2 | new_5_1_smile_v1 | | 완료 |
 | 7 | 5-3 | q9_frozen_bed_v3 | new_5_3_bed_v1 | | |
 | 7 | 5-4 시작 | q10_by_the_stove_v3 | new_5_4_stove_v1 | | |
