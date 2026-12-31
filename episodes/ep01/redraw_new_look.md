@@ -67,3 +67,17 @@
 | A11 끝 | new_a11_smile_v2 | 눈매를 기준 얼굴처럼 둥글고 부드럽게, 치켜 올라간 아이라인과 처진 눈썹 앞머리 없애기. 자세·배경은 그대로 |
 
 눈매는 3-2, 4-5, 4-7, 5-1, 5-3, 5-4도 확대해 보고 같은 문제가 있으면 함께 고친다.
+
+### Canva로 먼저 고친 눈매 (2026-12-31 저녁, 사용자 확인 전)
+
+원본은 사용자의 Canva 업로드함에 있다. 작업 공간에서 바로 내려받을 수 없어 아직 저장소 그림은 바뀌지 않았다. 작은 미리보기로만 확인했으므로 받은 뒤 눈·손·새를 확대해 검수한다.
+
+| 새 이름 | Canva 그림 |
+| --- | --- |
+| new_a6_low_pen_v2 | MAHfSYSTGr8 |
+| new_a6_low_turn_v2 | MAHfSSQ1ucc |
+| new_a7_open_window_v2 | MAHfSeDooM4 |
+| new_a7_reach_v2 | MAHfSbVwVqs |
+| new_a8_hand_drops_v2 | MAHfSZsR6Qg |
+
+남은 눈매: new_a9_hops_v2, new_a10_warm_v2, new_a11_smile_v2 (Canva 무료 사용량 소진. ChatGPT에서 이어서).
