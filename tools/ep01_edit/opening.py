@@ -1,7 +1,7 @@
 import subprocess,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt,fftconvolve
 run=lambda *a:subprocess.run(['ffmpeg','-v','error','-y',*a],check=True)
-C=[('O1',3.05,5.0,1.3),('O2',.7,2.9,1),('U1',0.,4.05,1),('O4',.15,4.4,1),('A5',2.35,4.95,1),('U2',.13,5.0,1)]
+C=[('O1',3.05,5.0,1.3),('O2',.7,2.9,1),('U1',0.,4.05,1),('O4',.15,4.4,1),('A5',2.35,4.95,1),('U3',.125,5.0,1)]
 T=[];t=0
 for i,(c,a,b,s) in enumerate(C):
     n=round((b-a)*s*24);d=n/24
@@ -56,10 +56,13 @@ def tap(f,dec,d=.18):
 add(fx,tap(1900,45),T[3]+2.25,.16);add(fx,tap(2100,50),T[3]+2.36,.11)
 for q in(2.8,3.25,3.42):add(fx,tap(420,70),T[3]+q,.10) # quill
 for q in(2.8,3.25,3.9):add(fx,tap(2600,38,.3),T[4]+q-2.35,.34);add(fx,tap(1250,60),T[4]+q-2.35,.18)
-add(fx,tap(330,55),T[5]+.45,.14);add(fx,tap(900,40),T[5]+1.75,.25);add(fx,tap(520,30),T[5]+1.9,.2)
-add(fx,whoosh(.8,200,900),T[5]+2.25,.45)
-for q in np.arange(3.35,4.25,.13):add(fx,flap(),T[5]+q,.5)
-add(fx,tap(1900,45),T[5]+4.28,.14)
+add(fx,tap(330,55),T[5]+.5,.12)
+# palm on the glass, frost crackling outward, pane pushed open
+add(fx,tap(210,45),T[5]+1.9,.16)
+for q in np.sort(rng.uniform(1.92,2.7,46)):add(fx,tap(rng.uniform(3200,7600),rng.uniform(160,320),.05),T[5]+q,rng.uniform(.02,.07))
+add(fx,whoosh(.9,200,900),T[5]+2.4,.5);add(fx,tap(140,18,.4),T[5]+2.42,.16)
+for q in np.arange(3.5,4.25,.12):add(fx,flap(),T[5]+q,.5)
+add(fx,tap(1900,45),T[5]+4.3,.14)
 y=mus/np.abs(mus).max()*.5+fx*.42;L=np.stack([y,np.roll(y,int(.011*R))*.97],1);L[-int(.5*R):]*=np.linspace(1,0,int(.5*R))[:,None];L/=max(1,np.abs(L).max()/.9)
 sf.write('op/a.wav',L,R)
 run('-i','op/v.mp4','-i','op/a.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-16:TP=-1.5:LRA=11','-ar','48000','-c:a','aac','-b:a','192k','-t',f'{t:.3f}','-movflags','+faststart','/mnt/user-data/outputs/ep01_opening.mp4')
