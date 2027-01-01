@@ -38,7 +38,7 @@ One continuous fast chase shot, camera just behind and slightly below the bird, 
 ## A4 새의 눈으로 올려다본 옆모습 → A5
 
 - 방법: **이어 찍기** · 5초 · 3인칭 → 1인칭 도도 · 아래에서 올려다봄
-- 시작 프레임: `ep01_new_a4_window_side_v1.png` / 끝 프레임: `ep01_new_a6_low_pen_v1.png`
+- 시작 프레임: `ep01_new_a4_window_side_v1.png` / 끝 프레임: `ep01_new_a6_low_pen_v2.png`
 - 이음: 새의 눈이 된 채로 그녀를 본다
 - 대사·소리: 왈츠가 거의 안 들린다. 펜 소리 톡, 톡 / 나레이션: 성에서 가장 높은 방. 그녀의 손이 닿으면, 무엇이든 얼어붙었거든요.
 
@@ -49,7 +49,7 @@ One continuous slow glide, third person into first person. FIRST SECOND: the bir
 ## A5 도도가 부리로 톡톡 두드린다 → A6
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 방 안에서 창밖을 봄 · 고정
-- 시작 프레임: `ep01_new_a5_beak_tap_v1.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_new_a5_beak_tap_v2.png` / 끝 프레임: 없음
 - 이음: 새가 올려다본 자리에 그녀의 얼굴
 - 대사·소리: 펜 톡톡 → 부리 톡톡
 
@@ -60,7 +60,7 @@ Seen from inside the room, low at desk height, camera locked, shallow focus on t
 ## A6 그녀가 고개를 돌려 내려다본다 → A7
 
 - 방법: **시선으로 잇기** · 5초 · 1인칭 도도 · 로우 앵글 고정
-- 시작 프레임: `ep01_new_a6_low_pen_v1.png` / 끝 프레임: `ep01_new_a6_low_turn_v1.png`
+- 시작 프레임: `ep01_new_a6_low_pen_v2.png` / 끝 프레임: `ep01_new_a6_low_turn_v2.png`
 - 이음: 내려다보는 눈에서 창밖 3인칭으로
 - 대사·소리: 톡톡 → 정적
 
@@ -71,7 +71,7 @@ First person through the small bird's eyes, very low angle from the sill, lookin
 ## A7 저도 모르게 쓰다듬으려는 손 → A8
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 창밖에서 · 아주 느린 다가가기
-- 시작 프레임: `ep01_new_a7_open_window_v1.png` / 끝 프레임: `ep01_new_a7_reach_v1.png`
+- 시작 프레임: `ep01_new_a7_open_window_v2.png` / 끝 프레임: `ep01_new_a7_reach_v2.png`
 - 이음: 머리에 닿기 직전의 손
 - 대사·소리: 걸쇠, 바람 / (대사) 세라핀: …새?
 
@@ -82,7 +82,7 @@ Third person outside the open window, very slow push-in. FIRST SECOND: she has j
 ## A8 포기하고 떨구는 손 → A9
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 같은 자리 · 고정
-- 시작 프레임: `ep01_new_a7_reach_v1.png` / 끝 프레임: `ep01_new_a8_hand_drops_v1.png`
+- 시작 프레임: `ep01_new_a7_reach_v2.png` / 끝 프레임: `ep01_new_a8_hand_drops_v2.png`
 - 이음: 떨어지는 손을 새가 본다
 - 대사·소리: 바람이 잦아든다. 작은 한숨 / (대사) 세라핀: …됐어. 어차피 얼어 버릴 텐데.
 
@@ -93,7 +93,7 @@ Same camera, locked. FIRST SECOND: fingertips almost touching the bird, she noti
 ## A9 떨군 손 위로 폴짝 → A10
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 같은 자리 · 고정
-- 시작 프레임: `ep01_new_a8_hand_drops_v1.png` / 끝 프레임: `ep01_new_a9_hops_v1.png`
+- 시작 프레임: `ep01_new_a8_hand_drops_v2.png` / 끝 프레임: `ep01_new_a9_hops_v2.png`
 - 이음: 숨이 멎는다
 - 대사·소리: 폴짝, 숨 들이쉬는 소리 / (대사) 세라핀: 안 돼…!
 
@@ -104,7 +104,7 @@ Same camera, locked. FIRST SECOND: the bird looks at the lowered hand, looks up 
 ## A10 얼지 않는다. 따뜻하다 → A11
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 클로즈업으로 느린 다가가기
-- 시작 프레임: `ep01_new_a9_hops_v1.png` / 끝 프레임: `ep01_new_a10_warm_v1.png`
+- 시작 프레임: `ep01_new_a9_hops_v2.png` / 끝 프레임: `ep01_new_a10_warm_v2.png`
 - 이음: 온기를 확인하며 얼굴 가까이
 - 대사·소리: 태엽 소리 틱틱틱—틱, 오르골 / (대사) 세라핀: …따뜻해.
 
@@ -115,7 +115,7 @@ Same camera, almost locked, only a very slight push-in. FIRST SECOND: she waits 
 ## A11 얼굴에 부비적 → P11
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 클로즈업 · 고정
-- 시작 프레임: `ep01_new_a10_warm_v1.png` / 끝 프레임: `ep01_new_a11_smile_v1.png`
+- 시작 프레임: `ep01_new_a10_warm_v2.png` / 끝 프레임: `ep01_new_a11_smile_v2.png`
 - 이음: 새를 뺨에 댄 채 손으로 내려간다 (P11)
 - 대사·소리: 깃 스치는 소리, 짧은 웃음 / 나레이션: 그날 밤, 처음으로, 얼지 않는 친구가 찾아왔습니다.
 
@@ -126,7 +126,7 @@ Same camera, locked. FIRST SECOND: she lifts the glowing bird from her chest up 
 ## P11 첫 미소에서 손으로 → 2-1
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 손으로 내려감
-- 시작 프레임: `ep01_new_a11_smile_v1.png` / 끝 프레임: `ep01_new_2_1_hands_v1.png`
+- 시작 프레임: `ep01_new_a11_smile_v2.png` / 끝 프레임: `ep01_new_2_1_hands_v1.png`
 - 이음: 손을 따라 카메라가 내려간다
 - 대사·소리: 그녀의 노래가 시작된다
 
@@ -170,7 +170,7 @@ Wide high-angle shot, extremely slow pull-out. FIRST SECOND: she sits small by t
 ## 3-1 노크 → 3-2
 
 - 방법: **동작으로 잇기** · 5초 · 3인칭 · 미디엄 와이드 · 그녀 뒤
-- 시작 프레임: `ep01_new_3_1_knock_v1.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_new_3_1_knock_v2.png` / 끝 프레임: 없음
 - 이음: 손이 머리로 올라가는 동작을 다음 컷이 이어받는다
 - 대사·소리: 실례합니다?
 
