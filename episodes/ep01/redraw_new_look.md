@@ -89,3 +89,5 @@ Canva 5장과 ChatGPT E1~E8은 눈만 고친 것이라 얼굴이 기준과 달�
 ### 2027-01-01 낮: 통과한 그림
 
 얼굴을 기준과 나란히 비교해 통과: new_a5_beak_tap_v2, new_a6_low_pen_v2, new_a6_low_turn_v2, new_a7_open_window_v2, new_a7_reach_v2, new_a8_hand_drops_v2, new_a9_hops_v2, new_a10_warm_v2, new_a11_smile_v2, new_3_1_knock_v2. 이어서 3-2, 4-5, 4-7, 4-11, 4-12, 4-15, 5-1, 5-3, 5-4의 얼굴을 같은 방법으로 새로 그린다.
+
+모두 완료 (2027-01-01 14시): 3-2, 4-5, 4-7, 4-11, 4-12, 4-15, 4-17, 5-1, 5-3, 5-4도 v2로 교체. 영상 대기열은 01번부터 대기.

@@ -181,7 +181,7 @@ Medium-wide shot from behind her, camera locked. She stands still, looking at th
 ## 3-2 매무새 정돈 → 3-3
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 미디엄 클로즈업
-- 시작 프레임: `ep01_new_3_2_tidy_v1.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_new_3_2_tidy_v2.png` / 끝 프레임: 없음
 - 이음: 문고리를 보는 눈 → 문 반대편, 그의 눈
 - 대사·소리: 혹시 여기 새 한 마리 안 왔나요?
 
@@ -247,7 +247,7 @@ First-person view through his eyes, looking down at her from above as she leans 
 ## 4-5 그의 손에 닿기 직전, 낚아챈다 → 4-6
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 엘리안 어깨 너머 · 거의 고정
-- 시작 프레임: `ep01_new_4_5_start_v1.png` / 끝 프레임: `ep01_new_4_7_hold_v1.png`
+- 시작 프레임: `ep01_new_4_5_start_v2.png` / 끝 프레임: `ep01_new_4_7_hold_v2.png`
 - 이음: 새를 품에 안고 눈을 들어 그를 본다
 - 대사·소리: 탁! → 숨소리
 
@@ -269,7 +269,7 @@ Medium close-up over her shoulder, camera locked. FIRST SECOND: he blinks at her
 ## 4-7 증거 있어요? → 4-8
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 엘리안 어깨 너머
-- 시작 프레임: `ep01_new_4_7_hold_v1.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_new_4_7_hold_v2.png` / 끝 프레임: 없음
 - 이음: 아래로 내려간 눈을 따라 그녀의 시점으로
 - 대사·소리: 이 새가 당신 거라는 증거가 있어요?
 
@@ -313,7 +313,7 @@ First-person extreme close-up. Her slender fingertip spreads one brass wing open
 ## 4-11 내밀었다가 도로 품으로 → 4-12
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 투샷 → 클로즈업
-- 시작 프레임: `ep01_new_4_11_offer_v1.png` / 끝 프레임: `ep01_new_4_12_tear_v1.png`
+- 시작 프레임: `ep01_new_4_11_offer_v2.png` / 끝 프레임: `ep01_new_4_12_tear_v2.png`
 - 이음: 내민 손이 도로 가슴으로, 카메라는 얼굴로
 - 대사·소리: 음악이 한 음으로 줄어든다
 
@@ -324,7 +324,7 @@ FIRST SECOND: close two-shot, she reluctantly holds the bird out to him on her o
 ## 4-12 맺히는 눈물에서 그의 눈으로 → 4-13
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 클로즈업
-- 시작 프레임: `ep01_new_4_12_tear_v1.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_new_4_12_tear_v2.png` / 끝 프레임: 없음
 - 이음: 젖은 눈과 마주친 그의 얼굴로
 - 대사·소리: (V.O.) 얘만, 얼지 않았는데
 
@@ -346,7 +346,7 @@ Medium close-up over her shoulder, camera locked. FIRST SECOND: he meets her wet
 ## 4-14 손이 닿고, 소스라쳐 뗀다 → 4-15
 
 - 방법: **이어 찍기** · 5초 · 익스트림 클로즈업 → 엘리안 어깨 너머
-- 시작 프레임: `ep01_new_4_14_touch_v1.png` / 끝 프레임: `ep01_new_4_15_fear_v1.png`
+- 시작 프레임: `ep01_new_4_14_touch_v1.png` / 끝 프레임: `ep01_new_4_15_fear_v2.png`
 - 이음: 정지한 순간 → 확 물러나는 카메라
 - 대사·소리: 소리가 멎었다가 숨소리로 돌아온다
 
@@ -357,7 +357,7 @@ FIRST SECOND: extreme close-up, his large warm hands close gently around her sle
 ## 4-15 얼려 버렸을까 봐 → 4-16
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 엘리안 어깨 너머 · 고정
-- 시작 프레임: `ep01_new_4_15_fear_v1.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_new_4_15_fear_v2.png` / 끝 프레임: 없음
 - 이음: 올라가는 손을 다음 컷이 받는다
 - 대사·소리: 미안, 나… 손이, 얼—
 
@@ -379,7 +379,7 @@ Medium close-up over her shoulder. FIRST SECOND: his hand comes up into frame. H
 ## 4-17 큰일 났다, 그리고 텅 빈 복도 → 5-1
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 무릎 위 · 고정
-- 시작 프레임: `ep01_new_4_17_start_v1.png` / 끝 프레임: `ep01_new_4_17_end_v1.png`
+- 시작 프레임: `ep01_new_4_17_start_v2.png` / 끝 프레임: `ep01_new_4_17_end_v2.png`
 - 이음: 그가 사라진 자리에 고요가 남는다
 - 대사·소리: 12시 되기 전엔 창문 열어 주세요! → 정적
 
@@ -390,7 +390,7 @@ Knees-up shot in the corridor, camera locked, the gold door frame at the LEFT ed
 ## 5-1 덩그러니, 그리고 싱긋 → 5-2
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 무릎 위 → 클로즈업
-- 시작 프레임: `ep01_new_4_17_end_v1.png` / 끝 프레임: `ep01_new_5_1_smile_v1.png`
+- 시작 프레임: `ep01_new_4_17_end_v2.png` / 끝 프레임: `ep01_new_5_1_smile_v2.png`
 - 이음: 긴 복도를 가로질러 얼굴까지 다가간다
 - 대사·소리: …도도야? → 뽀로로~
 
@@ -401,7 +401,7 @@ FIRST SECOND: silence, she stands alone beside her doorway on the left. Her eyes
 ## 5-2 웃음에서 문 안으로 → 5-3
 
 - 방법: **동작으로 잇기** · 5초 · 3인칭 · 클로즈업
-- 시작 프레임: `ep01_new_5_1_smile_v1.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_new_5_1_smile_v2.png` / 끝 프레임: 없음
 - 이음: 문이 닫히며 화면이 까매지고, 얼어붙은 방에서 열린다
 - 대사·소리: 문 닫힘 → 바사삭
 
@@ -412,7 +412,7 @@ Close-up. She laughs without a sound and presses her forehead to the bird. LAST 
 ## 5-3 얼어붙은 침대 → 5-4
 
 - 방법: **동작으로 잇기** · 5초 · 3인칭 · 위에서 비스듬히 · 천천히 내려감
-- 시작 프레임: `ep01_new_5_3_bed_v1.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_new_5_3_bed_v2.png` / 끝 프레임: 없음
 - 이음: 주황빛 쪽을 본다 → 난로
 - 대사·소리: 바사삭, 숨
 
@@ -423,7 +423,7 @@ Gentle high diagonal shot above the frosted bed, slow descending camera. FIRST S
 ## 5-4 난로 곁, 그리고 밤하늘 → 5-5
 
 - 방법: **이어 찍기** · 5초 · 3인칭 → 창밖 공중
-- 시작 프레임: `ep01_new_5_4_stove_v1.png` / 끝 프레임: `ep01_new_5_5_sky_v1.png`
+- 시작 프레임: `ep01_new_5_4_stove_v2.png` / 끝 프레임: `ep01_new_5_5_sky_v1.png`
 - 이음: 창밖으로 빠져나가 파티가 끝나 불이 꺼진 성의 밤하늘로 나간다
 - 대사·소리: 넌 따뜻한 데서 자. → 시계탑 종
 
