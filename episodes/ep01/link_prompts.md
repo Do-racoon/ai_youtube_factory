@@ -49,7 +49,7 @@ One continuous slow glide, third person into first person. FIRST SECOND: the bir
 ## A5 도도가 부리로 톡톡 두드린다 → A6
 
 - 방법: **시선으로 잇기** · 5초 · 3인칭 · 방 안에서 창밖을 봄 · 고정
-- 시작 프레임: `ep01_new_a5_beak_tap_v2.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_new_a5_beak_tap_v3.png` / 끝 프레임: 없음
 - 이음: 새가 올려다본 자리에 그녀의 얼굴
 - 대사·소리: 펜 톡톡 → 부리 톡톡
 
