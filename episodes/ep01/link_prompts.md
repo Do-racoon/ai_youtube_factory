@@ -148,7 +148,7 @@ Extreme close-up from the side, camera locked. Slender female fingers stroke the
 ## 2-2 손난로와 같은 각인 → 2-3
 
 - 방법: **소리로 잇기** · 5초 · 익스트림 클로즈업 · 초점 이동
-- 시작 프레임: `ep01_new_2_2_insert_v1.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_new_2_2_insert_v2.png` / 끝 프레임: 없음
 - 이음: 노크 소리에 손과 새가 동시에 움찔한다
 - 대사·소리: (시녀) 똑똑
 
