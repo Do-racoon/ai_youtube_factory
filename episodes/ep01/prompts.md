@@ -49,7 +49,7 @@ Same face in every view. Warm workshop light, plain light grey background.
 No text, no logo, no watermark.
 ```
 
-### 소품: 손난로와 태엽 새
+### 소품: 손난로와 도도(태엽 새)
 
 ```
 Product reference sheet, photorealistic.
