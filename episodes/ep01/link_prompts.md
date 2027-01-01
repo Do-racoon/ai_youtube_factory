@@ -27,7 +27,7 @@ One continuous fast chase shot close behind the bird. FIRST SECOND: it weaves le
 ## A3 벽 옆을 질주해 꼭대기로 → A4
 
 - 방법: **이어 찍기** · 5초 · 3인칭 · 새 뒤 살짝 아래 · 고속 상승 → 급감속
-- 시작 프레임: `ep01_new_a3_wall_v1.png` / 끝 프레임: `ep01_new_a4_window_side_v1.png`
+- 시작 프레임: `ep01_new_a3_wall_v1.png` / 끝 프레임: `ep01_new_a4_window_side_v2.png`
 - 이음: 창 앞에서 속도를 줄인다
 - 대사·소리: 날갯짓, 바람, 멀어지는 왈츠 / 나레이션: 단 한 사람만 빼고요.
 
@@ -38,7 +38,7 @@ One continuous fast chase shot, camera just behind and slightly below the bird, 
 ## A4 새의 눈으로 올려다본 옆모습 → A5
 
 - 방법: **이어 찍기** · 5초 · 3인칭 → 1인칭 도도 · 아래에서 올려다봄
-- 시작 프레임: `ep01_new_a4_window_side_v1.png` / 끝 프레임: `ep01_new_a6_low_pen_v2.png`
+- 시작 프레임: `ep01_new_a4_window_side_v2.png` / 끝 프레임: `ep01_new_a6_low_pen_v2.png`
 - 이음: 새의 눈이 된 채로 그녀를 본다
 - 대사·소리: 왈츠가 거의 안 들린다. 펜 소리 톡, 톡 / 나레이션: 성에서 가장 높은 방. 그녀의 손이 닿으면, 무엇이든 얼어붙었거든요.
 
