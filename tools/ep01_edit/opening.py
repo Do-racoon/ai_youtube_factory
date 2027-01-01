@@ -1,7 +1,7 @@
 import subprocess,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt,fftconvolve
 run=lambda *a:subprocess.run(['ffmpeg','-v','error','-y',*a],check=True)
-C=[('O1',3.05,5.0,1.3),('O2',.7,2.9,1),('O3',0.,4.0,1),('O4',.15,4.4,1),('A5',2.35,4.95,1),('A6',2.7,5.0,1),('A6b',.05,5.0,1)]
+C=[('O1',3.05,5.0,1.3),('O2',.7,2.9,1),('U1',0.,4.05,1),('O4',.15,4.4,1),('A5',2.35,4.95,1),('U2',.13,5.0,1)]
 T=[];t=0
 for i,(c,a,b,s) in enumerate(C):
     n=round((b-a)*s*24);d=n/24
@@ -42,12 +42,12 @@ ir=rng.standard_normal(int(1.8*R))*np.exp(-X(1.8)*3.4);ir/=np.sqrt((ir**2).sum()
 mu=sosfilt(butter(3,600,'low',fs=R,output='sos'),mus);tt=np.arange(N)/R
 w=np.interp(tt,[0,T[2],T[2]+2.2],[1,1,0]);g=np.interp(tt,[0,.6,T[2],T[2]+2.5,T[3],t],[.2,1,1,.55,.38,.34]);mus=(mus*w+mu*(1-w)*1.3)*g
 nz=rng.standard_normal(N);wind=sosfilt(butter(2,[180,900],'band',fs=R,output='sos'),nz)*(1+.5*np.sin(2*np.pi*.23*tt)+.3*np.sin(2*np.pi*.61*tt+1))
-wg=np.interp(tt,[0,T[1],T[1]+.3,T[1]+1,T[2],T[2]+.4,T[3]-.4,T[3]+1,T[4]-.02,T[4],T[6]+2.6,T[6]+2.9,t],[.06,.06,.25,.1,.2,.5,.4,.14,.14,.03,.03,.22,.16]);fx+=wind*wg
+wg=np.interp(tt,[0,T[1],T[1]+.3,T[1]+1,T[2],T[2]+.4,T[3]-.4,T[3]+1,T[4]-.02,T[4],T[5]+2.3,T[5]+2.7,t],[.06,.06,.25,.1,.2,.5,.4,.14,.14,.03,.03,.22,.16]);fx+=wind*wg
 def whoosh(d,lo,hi):
     n=rng.standard_normal(int(d*R));x=X(d);o=np.zeros_like(n)
     for c in np.geomspace(lo,hi,6):o+=sosfilt(butter(2,[c*.8,c*1.25],'band',fs=R,output='sos'),n)*np.exp(-((x/d-(.25+.5*(np.log(c/lo)/np.log(hi/lo))))/.18)**2)
     return o
-add(fx,whoosh(.9,350,3500),T[1]+.0,1.1);add(fx,whoosh(.7,400,2500),T[2]+1.35,.7)
+add(fx,whoosh(.9,350,3500),T[1]+.0,1.1);[add(fx,whoosh(.45,300,1500),T[2]+q,.45) for q in(.0,.6,1.9)]
 def flap():
     x=X(.11);return sosfilt(butter(2,[250,1800],'band',fs=R,output='sos'),rng.standard_normal(len(x)))*np.sin(np.pi*x/.11)**2
 for q in np.arange(.35,2.15,.15):add(fx,flap(),T[3]+q,.8)
@@ -56,9 +56,10 @@ def tap(f,dec,d=.18):
 add(fx,tap(1900,45),T[3]+2.25,.16);add(fx,tap(2100,50),T[3]+2.36,.11)
 for q in(2.8,3.25,3.42):add(fx,tap(420,70),T[3]+q,.10) # quill
 for q in(2.8,3.25,3.9):add(fx,tap(2600,38,.3),T[4]+q-2.35,.34);add(fx,tap(1250,60),T[4]+q-2.35,.18)
-add(fx,tap(330,55),T[6]+1.45,.16);add(fx,tap(900,40),T[6]+2.72,.25);add(fx,tap(520,30),T[6]+2.84,.2)
-for q in(3.5,3.62,3.74,3.86):add(fx,flap(),T[6]+q,.5)
-add(fx,tap(1900,45),T[6]+4.0,.14)
+add(fx,tap(330,55),T[5]+.45,.14);add(fx,tap(900,40),T[5]+1.75,.25);add(fx,tap(520,30),T[5]+1.9,.2)
+add(fx,whoosh(.8,200,900),T[5]+2.25,.45)
+for q in np.arange(3.35,4.25,.13):add(fx,flap(),T[5]+q,.5)
+add(fx,tap(1900,45),T[5]+4.28,.14)
 y=mus/np.abs(mus).max()*.5+fx*.42;L=np.stack([y,np.roll(y,int(.011*R))*.97],1);L[-int(.5*R):]*=np.linspace(1,0,int(.5*R))[:,None];L/=max(1,np.abs(L).max()/.9)
 sf.write('op/a.wav',L,R)
 run('-i','op/v.mp4','-i','op/a.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-16:TP=-1.5:LRA=11','-ar','48000','-c:a','aac','-b:a','192k','-t',f'{t:.3f}','-movflags','+faststart','/mnt/user-data/outputs/ep01_opening.mp4')
