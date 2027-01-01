@@ -302,7 +302,7 @@ Medium shot over her shoulder, camera locked. FIRST SECOND: he remembers his man
 ## 4-10 날개깃의 이름 → 4-11
 
 - 방법: **동작으로 잇기** · 5초 · 1인칭 · 세라핀
-- 시작 프레임: `ep01_new_4_10_wing_v1.png` / 끝 프레임: 없음
+- 시작 프레임: `ep01_new_4_10_wing_v2.png` / 끝 프레임: 없음
 - 이음: 내려가는 손이 다음 컷의 내미는 손이 된다
 - 대사·소리: (V.O.) …그의 이름이었다
 
